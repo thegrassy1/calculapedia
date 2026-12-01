@@ -1868,6 +1868,7 @@ set('cost',P>0?money(tubes*P):'—');`,
     faqs:[
       {q:'How many linear feet does a tube of caulk cover?',a:'A 10&nbsp;oz tube covers about <strong>54&nbsp;ft at 3/16"</strong>, 30&nbsp;ft at 1/4", 13&nbsp;ft at 3/8", or 7&nbsp;ft at 1/2" — depending on bead size.'},
       {q:'How much caulk do I need for windows and doors?',a:'A typical exterior window or door perimeter is about 20–25 linear feet. With a 3/16" bead, <strong>one 10&nbsp;oz tube</strong> handles 2–3 windows comfortably.'},
+      {q:'How do I measure linear feet for a caulk estimate?',a:'Measure each joint that will receive caulk from end to end, then add the lengths. For a rectangular window, add all four sides rather than using only its width or height. Subtract sections that will not be caulked, such as an open doorway or a trim joint you are leaving unsealed.'},
       {q:'When should I use backer rod before caulking?',a:'Use foam backer rod in a joint that is too wide or deep for the bead you need; it supports the sealant, sets the depth, and helps prevent three-sided adhesion. Choose a rod slightly wider than the joint so it stays in place, then follow the sealant manufacturer&rsquo;s stated joint-size and depth limits.'}
     ]
   }
