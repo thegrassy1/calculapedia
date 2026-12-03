@@ -50,6 +50,8 @@ assert.match(html, /Should I subtract a bathtub or vanity from a tile floor esti
 assert.match(html, /Subtract a fixed bathtub or a full-footprint vanity only when no tile will go beneath it/);
 assert.match(html, /How much extra tile should I order for a backsplash\?/);
 assert.match(html, /Measure the backsplash as width × finished height, subtract only large fixed openings, and start with 10% extra for a straight layout/);
+assert.match(html, /Does grout-joint width change my tile overage\?/);
+assert.match(html, /For the purchase calculation, use the square-foot coverage printed on the box rather than reducing the area yourself for grout joints/);
 assert.match(html, /href="\/thinset-calculator"/);
 assert.match(html, /href="\/grout-calculator"/);
 assert.match(html, /<link rel="canonical" href="https:\/\/calculapedia\.com\/tile-calculator">/);
