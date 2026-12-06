@@ -56,7 +56,8 @@ set('cost',P>0?money(cy*1.10*P):'—');`,
       {q:'Should I round a ready-mix order up or down?',a:'Round the calculator&rsquo;s waste-adjusted result up to the supplier&rsquo;s ordering increment; do not round down. Confirm the available increment and any minimum load with the supplier, since those policies vary by location.'},
       {q:'How thick should a concrete patio or slab be?',a:'Use the thickness specified by the project plan, local requirements, and concrete supplier; structural loads, soil, reinforcement, and climate can affect the specification. Changing thickness changes the volume directly: a 5-inch slab needs 25% more concrete than the same area at 4 inches.'},
       {q:'Does this concrete calculator include the gravel base?',a:'No. It estimates the concrete only; measure the base as a separate volume using its finished length, width, and specified depth. Use the <a href="/gravel-calculator">gravel calculator</a> for that estimate. Do not use the concrete slab thickness as the gravel-base depth; follow the project plan and local requirements for the base specification.'},
-      {q:'How many 80 lb bags are in a cubic yard?',a:'About <strong>45 bags</strong> — each 80lb bag yields roughly 0.6 cubic feet and a cubic yard is 27 cubic feet.'}
+      {q:'How many 80 lb bags are in a cubic yard?',a:'About <strong>45 bags</strong> — each 80lb bag yields roughly 0.6 cubic feet and a cubic yard is 27 cubic feet.'},
+      {q:'Why can the bag count differ from the package label?',a:'The calculator uses planning yields of about 0.45 cubic feet for a 60 lb bag and 0.60 cubic feet for an 80 lb bag, then includes its 10% waste allowance. Actual yield can vary by mix and water addition. Use the yield printed on the specific mix you are buying as the final purchasing check, and round up to whole bags.'}
     ]
   }
 });
