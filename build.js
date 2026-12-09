@@ -614,11 +614,12 @@ set('cost',P>0?money(bundles*P):'—');`,
   content:{
     intro:'It takes your roof&rsquo;s footprint, multiplies by a pitch factor to get the true sloped area, converts to roofing &ldquo;squares&rdquo; (100 sq ft each), then to shingle bundles at 3 bundles per square plus 10% waste.',
     example:'<strong>Worked example — a 40&nbsp;ft × 30&nbsp;ft footprint, 6/12 pitch:</strong><br>1,200 × 1.12 = 1,344 sq ft → 13.4 squares → <strong>45 bundles</strong> with waste.',
-    h3:'Measure footprint, not slope',
-    p:'Enter the building&rsquo;s footprint (length × width as seen from above). The pitch factor converts it to the larger sloped surface area for you.',
+    h3:'Plan field shingles and trim materials separately',
+    p:'Enter the building&rsquo;s footprint (length × width as seen from above). The pitch factor converts it to the larger sloped surface area for you. The bundle estimate is for field shingles only; price starter-strip shingles, ridge caps, underlayment, flashing, and fasteners separately.',
     faqs:[
-      {q:'How many bundles of shingles in a square?',a:'<strong>3 bundles</strong> cover one roofing square (100 sq ft) for standard architectural shingles.'},
-      {q:'How much extra for waste?',a:'About <strong>10%</strong> for a simple gable roof; 15% for roofs with many hips and valleys.'}
+      {q:'How many bundles of shingles are in a square?',a:'Many standard architectural shingle products use <strong>3 bundles per square</strong> (100 sq ft), but package coverage varies. Use the coverage printed on the exact shingle package to confirm bundles per square before ordering.'},
+      {q:'How much extra should I allow for shingle waste?',a:'For a simple gable roof, 10% is a planning allowance; use 15% when hips, valleys, dormers, or many penetrations create more cuts.'},
+      {q:'Are starter shingles and ridge caps included in this estimate?',a:'No. Estimate starter and ridge materials from linear feet, not roof squares, then use the manufacturer&rsquo;s coverage information to convert those lengths to packages.'}
     ]
   }
 });
