@@ -364,11 +364,12 @@ set('cost',P>0?money(Ln*P):'—');`,
   content:{
     intro:'It divides your fence run by the panel width to get the number of sections, then adds one post per section plus a final end post, and three rails per section.',
     example:'<strong>Worked example — a 100&nbsp;ft fence with 8&nbsp;ft sections:</strong><br>100 ÷ 8 = 13 sections → <strong>14 posts</strong> and 39 rails.',
-    h3:'Don&rsquo;t forget gates and corners',
-    p:'Each gate and corner usually needs an extra, heavier post. Add those to the post count above before you buy.',
+    h3:'Lay out gates and the last panel before you order',
+    p:'Enter only the length that will receive panels; keep each gate opening out of that run. A gate normally needs its own hinge and latch posts, sized for the gate and system. Confirm the layout with the manufacturer, and do not assume the calculator&rsquo;s extra end post is a gate post.',
     faqs:[
       {q:'How far apart should fence posts be?',a:'Most wood and vinyl fences use <strong>6–8 ft</strong> spacing between posts.'},
-      {q:'How many posts for a 100 ft fence?',a:'At 8 ft spacing, about <strong>14 posts</strong> (sections plus one end post).'}
+      {q:'How many posts for a 100 ft fence?',a:'At 8 ft spacing, about <strong>14 posts</strong> (sections plus one end post).'},
+      {q:'What if my fence length does not divide evenly by the panel width?',a:'When the panel count is not whole, plan the last bay before buying. Depending on the system, you may cut a panel, use an approved shorter section, or adjust the spacing; do not assume a full-width panel fits the remaining space.'}
     ]
   }
 });
