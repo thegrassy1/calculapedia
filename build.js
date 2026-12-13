@@ -89,8 +89,8 @@ set('cost',P>0?money(bags*P):'—');`,
   content:{
     intro:'It multiplies your bed&rsquo;s length, width and depth to find the volume, then converts that into cubic yards (for bulk) and 2-cubic-foot bags (the common store size).',
     example:'<strong>Worked example — a 20&nbsp;ft × 5&nbsp;ft bed at 3&nbsp;inches deep:</strong><br>20 × 5 × (3 ÷ 12) = 25 cubic feet → 25 ÷ 27 = <strong>0.93 cubic yards</strong>. In bags: 25 ÷ 2 = <strong>13 bags</strong>.',
-    h3:'Bags or bulk?',
-    p:'Under about 1 cubic yard (~13 bags), bagged mulch is convenient. For larger areas, bulk delivery is usually cheaper per unit — the break-even is often around 1.5–2 cubic yards.',
+    h3:'Measure irregular beds before ordering',
+    p:'For a tapered bed, divide it into simple rectangles and triangles, calculate each area, and add them before entering the total. Use the finished spread area rather than the bed&rsquo;s edge-to-edge measurement where edging, shrubs, or a path will not receive mulch. A 100 sq ft bed at 3 inches needs 25 cubic feet, which is 0.93 cubic yards or 13 two-cubic-foot bags after rounding up. For soil amendment rather than surface cover, use the <a href="/compost-calculator">compost calculator</a> to plan that material separately.',
     faqs:[
       {q:'How many bags of mulch are in a yard?',a:'<strong>13.5 bags</strong> of the standard 2 cubic foot size make up one cubic yard.'},
       {q:'How deep should mulch be?',a:'<strong>2–3 inches</strong> is ideal — enough to suppress weeds and hold moisture without smothering roots.'}
