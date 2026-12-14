@@ -580,8 +580,8 @@ set('cost',P>0?money(tons*P):'—');`,
   content:{
     intro:'It calculates the volume of asphalt from your area and thickness, then converts to tons using a compacted hot-mix weight of about 145 lb per cubic foot.',
     example:'<strong>Worked example — a 40&nbsp;ft × 12&nbsp;ft driveway at 3&nbsp;inches:</strong><br>480 sq ft × (3 ÷ 12) = 120 cubic feet × 145 ÷ 2000 = <strong>8.7 tons</strong>.',
-    h3:'Compacted vs. loose',
-    p:'Asphalt is ordered by weight and compacts as it&rsquo;s rolled. This estimate is for the finished compacted thickness — the standard way suppliers quote.',
+    h3:'Measure irregular driveways by section',
+    p:'For an L-shaped driveway, measure each rectangular section separately and add the areas before calculating tonnage. For a triangular flare or apron, use base × height ÷ 2. Use the finished paved area—not the lot size or the gravel base footprint—then enter the combined area as a matching rectangle or calculate each section separately and add the tonnage results. Asphalt is ordered by weight and compacts as it&rsquo;s rolled, so this estimate uses the finished compacted thickness that suppliers typically quote.',
     faqs:[
       {q:'How thick should an asphalt driveway be?',a:'A residential driveway is usually <strong>2–3 inches</strong> of asphalt over a 4–8 inch gravel base.'},
       {q:'How much does a ton of asphalt cover?',a:'At 2 inches thick, one ton covers roughly <strong>80 sq ft</strong>.'}
