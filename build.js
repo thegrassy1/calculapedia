@@ -2108,10 +2108,11 @@ set('cost',P>0?money(tons*P):'—');`,
     intro:'It calculates the volume of your path or patio, converts it to cubic yards, then to tons using a typical compacted decomposed granite weight of about 1.5 tons per cubic yard.',
     example:'<strong>Worked example — a 20&nbsp;ft × 5&nbsp;ft path at 3&nbsp;inches deep:</strong><br>20 × 5 × (3 ÷ 12) = 25 cubic feet → ÷ 27 = <strong>0.93 cubic yards</strong> → × 1.5 = <strong>1.39 tons</strong>.',
     h3:'Decomposed granite vs. gravel',
-    p:'Decomposed granite (DG) contains fine particles that compact into a firm, sandy-textured surface — unlike loose gravel, which stays loose underfoot. That makes it a popular choice for walking paths and patios where a solid, walkable surface matters more than drainage.',
+    p:'Decomposed granite (DG) contains fine particles that compact into a firm, sandy-textured surface — unlike loose gravel, which stays loose underfoot. That makes it a popular choice for walking paths and patios where a solid, walkable surface matters more than drainage. Calculate a base layer separately from the DG topping; they can have different depths and material weights. Use the <a href="/gravel-calculator">gravel calculator</a> for a separate base-material estimate.',
     faqs:[
       {q:'How many tons of decomposed granite do I need per cubic yard?',a:'About <strong>1.5 tons</strong> per cubic yard once compacted, though it varies slightly by moisture and particle size.'},
-      {q:'How deep should decomposed granite be for a path?',a:'<strong>2–3 inches</strong> compacted is standard for a walking path. Driveways or patios that see more weight typically want <strong>3–4 inches</strong> over a compacted base.'}
+      {q:'How deep should decomposed granite be for a path?',a:'<strong>2–3 inches</strong> compacted is standard for a walking path. Driveways or patios that see more weight typically want <strong>3–4 inches</strong> over a compacted base.'},
+      {q:'Should I order extra decomposed granite for compaction?',a:'Enter the finished compacted depth you want, then confirm whether the supplier quotes its coverage or tonnage loose or compacted. Do not apply a universal compaction percentage: material gradation, moisture, and the supplier&rsquo;s stated yield can change the delivered quantity.'}
     ]
   }
 });
