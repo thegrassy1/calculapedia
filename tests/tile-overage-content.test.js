@@ -9,7 +9,7 @@ test('tile overage page explains the purchase formula and preserves SEO metadata
   execFileSync(process.execPath, ['build.js'], { cwd: root, stdio: 'pipe' });
   const html = fs.readFileSync(path.join(root, 'dist', 'tile-calculator.html'), 'utf8');
 
-  assert.match(html, /<title>Tile Overage Calculator — How Much Extra Tile Do I Need\? \(Boxes\)<\/title>/);
+  assert.match(html, /<title>Tile Overage Calculator: How Much Extra Tile\? \(Boxes\)<\/title>/);
   assert.match(html, /<link rel="canonical" href="https:\/\/calculapedia\.com\/tile-calculator">/);
   assert.match(html, /"@type":"FAQPage"/);
   assert.match(html, /Tile overage formula: measured area × \(1 \+ waste allowance\), then divide by box coverage and round up\./);

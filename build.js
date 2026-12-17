@@ -177,7 +177,7 @@ set('cost',P>0?money(Math.ceil(gal)*P):'—');`,
 C.push({
   slug:'tile-calculator', emoji:'◻️', name:'Tile Calculator',
   tile:'Tiles & boxes for floors & walls',
-  title:'Tile Overage Calculator — How Much Extra Tile Do I Need? (Boxes)',
+  title:'Tile Overage Calculator: How Much Extra Tile? (Boxes)',
   desc:'How much overage for tile do you need? Calculate whole boxes and use 10%, 15%, or 20% extra for cuts and breakage on floors, walls, bathrooms, and showers.',
   h1:'Tile Overage Calculator: How Much Extra Tile Do I Need?', sub:'Calculate tile quantity, square footage, waste allowance, boxes, and cost for floors and walls.',
   buy:'Shop floor & wall tile →',
