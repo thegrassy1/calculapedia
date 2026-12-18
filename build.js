@@ -137,8 +137,8 @@ set('cost',P>0?money(tons*P):'—');`,
 C.push({
   slug:'paint-calculator', emoji:'🎨', name:'Paint Calculator',
   tile:'Gallons needed for any room or wall',
-  title:'Paint Calculator — How Much Paint Do I Need? (Gallons per Room)',
-  desc:'Free paint calculator. Enter room size, coats, doors and windows to find how many gallons you need and the estimated cost.',
+  title:'Paint Calculator: How Much Paint for a Room? (Gallons & Coats)',
+  desc:'Calculate paint for a room from wall size, coats, doors, and windows. Get gallons to buy plus practical coverage, primer, and purchase-planning guidance.',
   h1:'Paint Calculator', sub:'How much paint do you need? Enter your room size, coats, and openings.',
   buy:'Shop interior paint →',
   inputs:[
@@ -163,13 +163,14 @@ set('area',Math.round(paint)+' sq ft');
 set('totalArea',Math.round(total)+' sq ft');
 set('cost',P>0?money(Math.ceil(gal)*P):'—');`,
   content:{
-    intro:'It measures your wall area (room perimeter × wall height), subtracts standard sizes for each door and window, multiplies by the number of coats, and divides by a gallon&rsquo;s coverage of about 350 sq ft.',
-    example:'<strong>Worked example — a 12&nbsp;ft × 12&nbsp;ft room, 8&nbsp;ft walls, 2 coats:</strong><br>Perimeter 48 × 8 = 384 sq ft of wall. Minus 1 door (21) + 2 windows (30) = 333 sq ft. × 2 ÷ 350 = <strong>1.9 gallons</strong> → buy <strong>2 gallons</strong>.',
-    h3:'Standard openings used',
-    p:'Each door counts as 21 sq ft and each window as 15 sq ft. Adjust the counts if your openings are unusually large.',
+    intro:'The formula is (2 × (length + width) × wall height − opening allowances) × coats ÷ 350. It uses 21 sq ft for each standard door and 15 sq ft for each standard window. The calculator rounds the purchase quantity up to whole gallons; it does not add a separate waste allowance.',
+    example:'<strong>Worked example — For a 12 ft × 12 ft room with 8 ft walls, one standard door, two standard windows, and two coats:</strong><br>2 × (12 + 12) × 8 = 384 sq ft. Subtract 21 + 30 sq ft of openings for 333 sq ft; 333 × 2 ÷ 350 = <strong>1.9 gallons</strong>, so buy <strong>2 gallons</strong>.',
+    h3:'Match the estimate to the paint label',
+    p:'The 350 sq ft figure is a planning rate for smooth, primed walls. If the walls are very porous, heavily textured, repaired, or changing from a dark color, start with the product label rather than assuming 350 sq ft per gallon. Primer is a separate material estimate: use its own label coverage and include only the surfaces you will prime. For patches or a new wall before painting, estimate sheet material with the <a href="/drywall-calculator">drywall calculator</a>.',
     faqs:[
-      {q:'How much paint for a 12×12 room?',a:'About <strong>2 gallons</strong> for two coats on 8-foot walls.'},
-      {q:'How many square feet does a gallon cover?',a:'Roughly <strong>350 sq ft</strong> per coat on a smooth, primed surface.'}
+      {q:'How much paint for a 12×12 room?',a:'With 8-foot walls, one standard door, two standard windows, and two coats, the calculator estimates <strong>2 gallons</strong>. Check the product label when the wall surface is porous or textured.'},
+      {q:'How many square feet does a gallon cover?',a:'This calculator uses <strong>350 sq ft per gallon per coat</strong> as a planning rate for smooth, primed walls. Use the coverage printed on your selected product for the final purchase.'},
+      {q:'Does this paint calculator include primer or waste?',a:'No. The result is rounded up to whole gallons but does not add a separate waste allowance, and primer needs its own estimate from the primer label coverage.'}
     ]
   }
 });
