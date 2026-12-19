@@ -101,9 +101,9 @@ set('cost',P>0?money(bags*P):'—');`,
 C.push({
   slug:'gravel-calculator', emoji:'⛏️', name:'Gravel Calculator',
   tile:'Tons & cubic yards for driveways & paths',
-  title:'Gravel Calculator — How Much Gravel Do I Need? (Tons & Yards)',
-  desc:'Free gravel calculator for driveways, paths and drainage. Enter area and depth for cubic yards, tons, and estimated cost.',
-  h1:'Gravel Calculator', sub:'How much gravel do you need? Enter the area and depth for cubic yards, tons, and cost.',
+  title:'Gravel Calculator for Driveways & Paths | Tons & Yards',
+  desc:'Calculate gravel for a driveway, path, or drainage project. Estimate cubic yards and tons, then confirm your supplier’s product weight and delivery minimum.',
+  h1:'Gravel Calculator', sub:'Estimate cubic yards and tons for a driveway, path, or drainage project before confirming the supplier’s product weight.',
   buy:'Find gravel & landscaping stone →',
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
@@ -123,13 +123,14 @@ set('tons',tons.toFixed(2)+' tons');
 set('cf',cf.toFixed(1)+' cu ft');
 set('cost',P>0?money(tons*P):'—');`,
   content:{
-    intro:'It calculates the volume of your area, converts it to cubic yards, then to tons using a typical gravel weight of about 1.4 tons per cubic yard.',
-    example:'<strong>Worked example — a 20&nbsp;ft × 10&nbsp;ft driveway at 4&nbsp;inches:</strong><br>20 × 10 × (4 ÷ 12) = 66.7 cubic feet → ÷ 27 = <strong>2.47 cubic yards</strong> → × 1.4 = <strong>3.46 tons</strong>.',
-    h3:'How deep should gravel be?',
-    p:'For a walking path, 2 inches is plenty. For a driveway that holds vehicle weight, aim for 4 inches of gravel over a compacted base.',
+    intro:'The calculator multiplies the finished length, width, and depth to find volume, converts cubic feet to cubic yards, then estimates tons using 1.4 tons per cubic yard. That weight is a planning assumption, not a product specification.',
+    example:'<strong>Worked example — a 20&nbsp;ft × 10&nbsp;ft driveway at 4&nbsp;inches finished depth:</strong><br>20 × 10 × (4 ÷ 12) = 66.7 cubic feet → 66.7 ÷ 27 = <strong>2.47 cubic yards</strong>. At the calculator&rsquo;s 1.4-ton planning weight, 2.47 × 1.4 = <strong>3.46 tons</strong>.',
+    h3:'Order from the finished, compacted plan',
+    p:'Measure the finished area and design depth before ordering, then keep base, surface stone, and drainage stone as separate estimates when the project calls for different materials. The calculator&rsquo;s ton result uses 1.4 tons per cubic yard; <strong>use the supplier&rsquo;s stated weight for the specific product</strong> to place the order, because density changes with rock type, gradation, and moisture. Confirm whether the quoted depth is loose or compacted, the supplier&rsquo;s delivery minimum, and the truck access before scheduling delivery. For a driveway or structural base, follow the project plan and local requirements rather than choosing a depth from a generic rule. If the gravel sits under a landscape surface, estimate separator coverage with the <a href="/landscape-fabric-calculator">landscape fabric calculator</a>.',
     faqs:[
-      {q:'How many tons of gravel are in a cubic yard?',a:'About <strong>1.4 tons</strong>, varying from 1.4 to 1.5 by stone type and moisture.'},
-      {q:'How much gravel for a driveway?',a:'A 20 × 10 ft driveway at 4 inches deep needs roughly <strong>2.5 cubic yards (~3.4 tons)</strong>.'}
+      {q:'How many tons of gravel are in a cubic yard?',a:'This calculator uses <strong>1.4 tons per cubic yard</strong> as a planning weight. Ask the supplier for the stated weight of the exact gravel or stone product, since rock type, gradation, and moisture can change the conversion.'},
+      {q:'How much gravel for a driveway?',a:'A 20 × 10 ft area at 4 inches finished depth is 2.47 cubic yards. At the calculator&rsquo;s planning weight, that is about <strong>3.46 tons</strong>. Use the specified finished depth and the supplier&rsquo;s product weight for the final order.'},
+      {q:'Should I order gravel by yards or tons?',a:'Use the unit your supplier sells, but start by calculating volume from the finished dimensions. If ordering by tons, convert with the supplier&rsquo;s stated tons-per-yard weight for the exact product. If ordering by cubic yards, round up according to the supplier&rsquo;s delivery increment rather than rounding down.'}
     ]
   }
 });
