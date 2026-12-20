@@ -416,9 +416,9 @@ set('cost',P>0?money(boards*P):'—');`,
 C.push({
   slug:'flooring-calculator', emoji:'🪟', name:'Flooring Calculator',
   tile:'Boxes of laminate, vinyl or hardwood',
-  title:'Flooring Calculator — How Much Flooring Do I Need? (Boxes)',
-  desc:'Free flooring calculator for laminate, vinyl and hardwood. Enter room size and box coverage for boxes needed, with waste and cost.',
-  h1:'Flooring Calculator', sub:'How much flooring do you need? Enter your room size and box coverage.',
+  title:'Flooring Calculator: How Many Boxes Do I Need? (With Waste)',
+  desc:'Calculate flooring boxes from room size and box coverage. Use a 10% waste allowance for a straight layout, round up to whole boxes, and plan purchases by product lot.',
+  h1:'Flooring Calculator', sub:'Estimate flooring boxes from room size and the coverage printed on the product box.',
   buy:'Shop laminate & vinyl flooring →',
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
@@ -438,13 +438,14 @@ set('area',area.toFixed(0)+' sq ft');
 set('areaW',areaW.toFixed(0)+' sq ft');
 set('cost',P>0?money(boxes*P):'—');`,
   content:{
-    intro:'It finds your room area, adds 10% for cuts and waste, then divides by the square footage each box of flooring covers (printed on the box label).',
-    example:'<strong>Worked example — a 12&nbsp;ft × 10&nbsp;ft room, 20 sq ft per box:</strong><br>120 sq ft × 1.10 = 132 sq ft ÷ 20 = <strong>7 boxes</strong>.',
-    h3:'Buy from the same batch',
-    p:'Order all your flooring at once from the same lot number — colors and patterns can shift slightly between production runs.',
+    intro:'Multiply the measured floor area by 1.10, divide by the coverage printed on the exact box, then round up to a whole box. The result is a purchase estimate, not a board-by-board cutting layout.',
+    example:'<strong>Worked example — a 12 ft × 10 ft room and 20 sq ft per box:</strong><br>For a 12 ft × 10 ft room and 20 sq ft per box, 120 sq ft × 1.10 = 132 sq ft; 132 ÷ 20 = 6.6, so buy 7 boxes.',
+    h3:'Plan the order before opening boxes',
+    p:'Start with 10% extra for a straight rectangular layout; use 15% as a planning allowance for diagonal layouts, several small rooms, or many doorways. Order all visible flooring from the same lot number when possible, since colors and patterns can shift between production runs. The price is your per-box estimate only; it does not include underlayment, trim, transition pieces, delivery, tax, or installation. Estimate underlayment separately with the <a href="/underlayment-calculator">underlayment calculator</a>.',
     faqs:[
-      {q:'How much extra flooring should I buy?',a:'<strong>10%</strong> for straight rooms, up to 15% for diagonal layouts or rooms with many angles.'},
-      {q:'How many square feet are in a box of laminate?',a:'It varies — commonly <strong>16–24 sq ft</strong>. Always check the box label and enter that figure.'}
+      {q:'How much extra flooring should I buy?',a:'Start with <strong>10%</strong> for a straight rectangular layout. Use 15% as a planning allowance when diagonal cuts, several small rooms, or many doorways leave fewer reusable offcuts.'},
+      {q:'How do I calculate flooring boxes?',a:'Multiply the measured area by the waste factor, divide by the square-foot coverage printed on the exact box, then round the result up to a whole box.'},
+      {q:'Should I buy extra flooring for repairs?',a:'If budget and storage allow, keep one unopened box from the same lot for future repairs. Check the manufacturer&rsquo;s storage guidance before storing it.'}
     ]
   }
 });
