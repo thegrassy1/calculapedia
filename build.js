@@ -237,9 +237,9 @@ set('cost',P>0&&coverage>0?money(boxes*P):'—');`,
 C.push({
   slug:'drywall-calculator', emoji:'🔲', name:'Drywall Calculator',
   tile:'Sheets needed for walls & ceilings',
-  title:'Drywall Calculator — How Many Sheets of Drywall Do I Need?',
-  desc:'Free drywall calculator. Enter room size and sheet size to find how many sheets of drywall you need, with waste and cost.',
-  h1:'Drywall Calculator', sub:'How much drywall do you need? Enter your room size for sheets and cost.',
+  title:'Drywall Calculator: How Many Sheets Do I Need? (Walls & Ceiling)',
+  desc:'Calculate drywall sheets for room walls, then plan ceiling sheets separately. Includes a 10% cut allowance, sheet-size guidance, and material-only cost estimate.',
+  h1:'Drywall Calculator', sub:'Estimate wall sheets first, then plan ceiling sheets as a separate area.',
   buy:'Shop drywall sheets →',
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
@@ -258,13 +258,15 @@ set('main',sheets+' sheets');
 set('area',Math.round(area)+' sq ft');
 set('cost',P>0?money(sheets*P):'—');`,
   content:{
-    intro:'It calculates your total wall area (room perimeter × height), adds 10% for waste and cuts, and divides by the area of one drywall sheet.',
-    example:'<strong>Worked example — a 12&nbsp;ft × 12&nbsp;ft room, 8&nbsp;ft walls, 4×8 sheets:</strong><br>Perimeter 48 × 8 = 384 sq ft × 1.10 = 422 ÷ 32 = <strong>14 sheets</strong>.',
-    h3:'Don&rsquo;t forget the ceiling',
-    p:'This estimate covers walls. If you&rsquo;re also drywalling the ceiling, add the room&rsquo;s floor area (length × width) and divide by your sheet size for the extra sheets.',
+    intro:'The calculator multiplies the room perimeter by wall height, adds 10% for cuts and damaged sheets, then divides by the area of one sheet. It is a wall-only purchase estimate; plan ceiling sheets separately.',
+    example:'<strong>Worked example — a 12&nbsp;ft × 12&nbsp;ft room, 8&nbsp;ft walls, 4×8 sheets:</strong><br>2 × (12 + 12) × 8 = 384 sq ft of walls. 384 × 1.10 = 422.4 sq ft; 422.4 ÷ 32 = 13.2, so buy <strong>14 sheets</strong>.',
+    h3:'Plan walls, openings, and ceiling sheets separately',
+    p:'Do not subtract a small door or window opening from this quick wall estimate: cuts around it can leave offcuts that are not useful elsewhere. For a detailed takeoff, lay out full sheets and subtract only large openings when the cut pieces will be reused. Treat the ceiling as a separate area: length × width, plus an allowance for its cuts, divided by the selected sheet coverage. Plan joints so their edges land on framing, and choose a sheet length that reduces end joints while remaining safe to handle. The optional price is your per-sheet estimate only; it excludes fasteners, joint compound, tape, corner bead, delivery, tax, and labor. Estimate finishing material separately with the <a href="/joint-compound-calculator">joint compound calculator</a>.',
     faqs:[
-      {q:'What size drywall sheet should I buy?',a:'4×8 ft sheets are easiest to handle solo; 4×12 ft sheets mean fewer seams but need two people.'},
-      {q:'How much extra drywall for waste?',a:'About <strong>10%</strong> covers offcuts and damaged sheets on a typical room.'}
+      {q:'What size drywall sheet should I buy?',a:'4×8 ft sheets are often easier to handle, while longer sheets can reduce end joints on a suitable layout. Use a size you can safely carry and install, and make sure the planned joints land on framing.'},
+      {q:'Should I subtract doors and windows from a drywall estimate?',a:'Not for a quick room estimate when the openings are small: the cuts may not create reusable pieces. For a detailed material takeoff, lay out the sheets first and subtract only large openings when the offcuts will be used elsewhere.'},
+      {q:'How do I add a drywall ceiling to the estimate?',a:'Calculate the ceiling separately as room length × width. Add a cut allowance, divide by the sheet coverage, and round up. Ceiling layout and handling needs can differ from the wall plan.'},
+      {q:'How much extra drywall for waste?',a:'This calculator adds <strong>10%</strong> for offcuts and damaged sheets on a typical room. Complex layouts, many openings, and long runs may need a separate sheet layout or cut list.'}
     ]
   }
 });
