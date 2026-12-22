@@ -805,8 +805,8 @@ set('cost',P>0?money(sheets*P):'—');`,
 C.push({
   slug:'baseboard-calculator', emoji:'📏', name:'Baseboard Calculator',
   tile:'Linear feet of trim & molding',
-  title:'Baseboard Calculator — How Much Trim Do I Need? (Linear Feet)',
-  desc:'Free baseboard and trim calculator. Enter your room size and doorways for the linear feet of molding needed and estimated cost.',
+  title:'Baseboard Calculator: Linear Feet, Waste & Board Lengths',
+  desc:'Baseboard calculator for linear feet of trim. Subtract doorway openings, add 10% waste, and plan stock lengths before buying molding.',
   h1:'Baseboard Calculator', sub:'How much baseboard do you need? Enter your room size and doorways.',
   buy:'Shop baseboard & trim →',
   inputs:[
@@ -827,13 +827,13 @@ set('perim',perim.toFixed(0)+' ft');
 set('linft',linft.toFixed(0)+' ft');
 set('cost',P>0?money(Math.ceil(linft)*P):'—');`,
   content:{
-    intro:'It adds up your room&rsquo;s perimeter, subtracts 3 feet for each doorway opening, and adds 10% for miter cuts and waste at corners.',
-    example:'<strong>Worked example — a 12&nbsp;ft × 12&nbsp;ft room with 1 doorway:</strong><br>Perimeter 48 − 3 = 45 ft × 1.10 = <strong>50 linear feet</strong>.',
-    h3:'Buy slightly long',
-    p:'Trim is sold in fixed lengths (8, 12, 16 ft). Buy lengths that minimize seams on your longest walls, and keep the offcuts for short runs.',
+    intro:'The calculator adds your room&rsquo;s perimeter, subtracts 3 feet for each doorway opening, then adds 10% for miter cuts and waste at corners. The calculator uses 3 feet per doorway as a quick planning deduction; measure wider openings separately before buying trim.',
+    example:'<strong>Worked example — a 12&nbsp;ft × 12&nbsp;ft room with one 3&nbsp;ft doorway:</strong><br>For a 12 × 12 ft room with one 3 ft doorway: (2 × (12 + 12) − 3) × 1.10 = 49.5 ft, so the calculator rounds up to <strong>50 linear feet</strong>.',
+    h3:'Plan board lengths, not just total footage',
+    p:'Trim is sold in fixed lengths (8, 12, and 16 ft). Make a wall-by-wall cut list before choosing stock lengths: use one piece on a wall when possible, put scarf joints away from outside corners, and reserve longer boards for the longest uninterrupted runs. Keep usable offcuts for short returns and closets. If you are also sizing ceiling trim, use the <a href="/crown-molding-calculator">crown molding calculator</a>.',
     faqs:[
-      {q:'How do I measure for baseboard?',a:'Add the length of every wall (the room perimeter), then subtract the width of each doorway.'},
-      {q:'How much extra trim should I buy?',a:'About <strong>10%</strong> to cover miter cuts and mistakes.'}
+      {q:'How do I measure for baseboard?',a:'Add the length of every wall (the room perimeter). Add the widths of only the openings that will not receive baseboard; do not subtract door casing or a doorway with trim that returns to the wall.'},
+      {q:'How much extra trim should I buy?',a:'This calculator adds <strong>10%</strong> for miter cuts and mistakes. A room with many short walls, outside corners, or returns may need a wall-by-wall cut list rather than relying on a percentage alone.'}
     ]
   }
 });
