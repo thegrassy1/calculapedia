@@ -597,8 +597,8 @@ set('cost',P>0?money(tons*P):'—');`,
 C.push({
   slug:'roofing-calculator', emoji:'🏠', name:'Roofing Calculator',
   tile:'Squares & shingle bundles',
-  title:'Roofing Calculator — How Many Shingles Do I Need? (Squares & Bundles)',
-  desc:'Free roofing calculator. Enter roof size and pitch for roofing squares and shingle bundles needed, with waste and cost.',
+  title:'Roof Shingle Calculator: Bundles, Squares & Waste',
+  desc:'Calculate roof shingle bundles and roofing squares from footprint and pitch. Includes a 10% waste allowance and a practical material-planning guide.',
   h1:'Roofing Calculator', sub:'How many shingles do you need? Enter your roof size and pitch.',
   buy:'Shop roofing shingles →',
   inputs:[
@@ -621,8 +621,8 @@ set('cost',P>0?money(bundles*P):'—');`,
   content:{
     intro:'It takes your roof&rsquo;s footprint, multiplies by a pitch factor to get the true sloped area, converts to roofing &ldquo;squares&rdquo; (100 sq ft each), then to shingle bundles at 3 bundles per square plus 10% waste.',
     example:'<strong>Worked example — a 40&nbsp;ft × 30&nbsp;ft footprint, 6/12 pitch:</strong><br>1,200 × 1.12 = 1,344 sq ft → 13.4 squares → <strong>45 bundles</strong> with waste.',
-    h3:'Plan field shingles and trim materials separately',
-    p:'Enter the building&rsquo;s footprint (length × width as seen from above). The pitch factor converts it to the larger sloped surface area for you. The bundle estimate is for field shingles only; price starter-strip shingles, ridge caps, underlayment, flashing, and fasteners separately.',
+    h3:'Measure each roof plane separately before adding waste',
+    p:'For a simple rectangular gable, enter the building&rsquo;s footprint (length × width as seen from above). For hips, dormers, additions, or intersecting roofs, measure each roof plane separately, calculate its sloped area, and add those areas before converting to squares. The 10% allowance is a starting point for a simple layout; increase it when valleys, hips, dormers, skylights, or many penetrations create cuts. The bundle estimate is for field shingles only: measure rake edges and eaves for starter-strip shingles, measure ridges and hips for cap shingles, and price underlayment, flashing, and fasteners separately. Confirm package coverage and the manufacturer&rsquo;s installation instructions before ordering.',
     faqs:[
       {q:'How many bundles of shingles are in a square?',a:'Many standard architectural shingle products use <strong>3 bundles per square</strong> (100 sq ft), but package coverage varies. Use the coverage printed on the exact shingle package to confirm bundles per square before ordering.'},
       {q:'How much extra should I allow for shingle waste?',a:'For a simple gable roof, 10% is a planning allowance; use 15% when hips, valleys, dormers, or many penetrations create more cuts.'},
