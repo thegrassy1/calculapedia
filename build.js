@@ -622,7 +622,7 @@ set('cost',P>0?money(bundles*P):'—');`,
     intro:'It takes your roof&rsquo;s footprint, multiplies by a pitch factor to get the true sloped area, converts to roofing &ldquo;squares&rdquo; (100 sq ft each), then to shingle bundles at 3 bundles per square plus 10% waste.',
     example:'<strong>Worked example — a 40&nbsp;ft × 30&nbsp;ft footprint, 6/12 pitch:</strong><br>1,200 × 1.12 = 1,344 sq ft → 13.4 squares → <strong>45 bundles</strong> with waste.',
     h3:'Measure each roof plane separately before adding waste',
-    p:'For a simple rectangular gable, enter the building&rsquo;s footprint (length × width as seen from above). For hips, dormers, additions, or intersecting roofs, measure each roof plane separately, calculate its sloped area, and add those areas before converting to squares. The 10% allowance is a starting point for a simple layout; increase it when valleys, hips, dormers, skylights, or many penetrations create cuts. The bundle estimate is for field shingles only: measure rake edges and eaves for starter-strip shingles, measure ridges and hips for cap shingles, and price underlayment, flashing, and fasteners separately. Confirm package coverage and the manufacturer&rsquo;s installation instructions before ordering.',
+    p:'For a simple rectangular gable, enter the building&rsquo;s footprint (length × width as seen from above). For hips, dormers, additions, or intersecting roofs, measure each roof plane separately, calculate its sloped area, and add those areas before converting to squares. The 10% allowance is a starting point for a simple layout; increase it when valleys, hips, dormers, skylights, or many penetrations create cuts. The bundle estimate is for field shingles only; price starter-strip shingles, ridge caps, underlayment, flashing, and fasteners separately; measure rake edges and eaves for starter-strip shingles and ridges and hips for cap shingles. Confirm package coverage and the manufacturer&rsquo;s installation instructions before ordering.',
     faqs:[
       {q:'How many bundles of shingles are in a square?',a:'Many standard architectural shingle products use <strong>3 bundles per square</strong> (100 sq ft), but package coverage varies. Use the coverage printed on the exact shingle package to confirm bundles per square before ordering.'},
       {q:'How much extra should I allow for shingle waste?',a:'For a simple gable roof, 10% is a planning allowance; use 15% when hips, valleys, dormers, or many penetrations create more cuts.'},
@@ -981,9 +981,9 @@ set('cost',P>0?money(packs*P):'—');`,
 C.push({
   slug:'crown-molding-calculator', emoji:'👑', name:'Crown Molding Calculator',
   tile:'Linear feet of crown molding',
-  title:'Crown Molding Calculator — How Much Crown Molding Do I Need?',
-  desc:'Free crown molding calculator. Enter your room size for the linear feet of molding needed, with a miter waste allowance and cost.',
-  h1:'Crown Molding Calculator', sub:'How much crown molding do you need? Enter your room size.',
+  title:'Crown Molding Calculator — Linear Feet, Stock Lengths &amp; Waste',
+  desc:'Calculate crown molding linear feet, add a practical miter waste allowance, and plan whole stock lengths for a room.',
+  h1:'Crown Molding Calculator', sub:'Estimate ceiling perimeter, add a miter-cut allowance, then convert the result into the stock lengths your supplier carries.' ,
   buy:'Shop crown molding →',
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'14',step:'0.1'},
@@ -1002,13 +1002,14 @@ set('perim',perim.toFixed(0)+' ft');
 set('linft',linft.toFixed(0)+' ft');
 set('cost',P>0?money(Math.ceil(linft)*P):'—');`,
   content:{
-    intro:'Crown molding runs the full perimeter of the ceiling. The calculator adds up all four walls and adds 12% for the angled miter cuts at every corner, which waste more than straight trim.',
-    example:'<strong>Worked example — a 14&nbsp;ft × 12&nbsp;ft room:</strong><br>Perimeter 52 ft × 1.12 = <strong>59 linear feet</strong>.',
-    h3:'Corners eat material',
-    p:'Inside and outside corners on crown are cut at compound angles, so mistakes are common. The 12% cushion gives you room to redo a bad cut.',
+    intro:'Crown molding runs around the ceiling perimeter. For a room with four walls, add every wall length; do not use the floor area. The calculator adds 12% for the compound miter cuts at corners, which use more material than a straight trim cut.',
+    example:'<strong>Worked example — a 14&nbsp;ft × 12&nbsp;ft room:</strong><br>A 14 ft × 12 ft room has a 52 ft ceiling perimeter. 52 × 1.12 = <strong>59 linear feet</strong>. If the available molding comes in 8 ft lengths, 59 ÷ 8 = 7.375, so buy <strong>8 lengths</strong>.',
+    h3:'Plan cuts around the stock lengths you can buy',
+    p:'Divide the waste-adjusted total by the stock length you can actually buy, then round up to whole pieces. Lay out long runs before cutting so offcuts can serve shorter walls where the profile and finish match. Buy an extra length when a long wall, a visible outside corner, or a complex return leaves little usable offcut. Compare straight-trim quantities with the <a href="/baseboard-calculator">baseboard calculator</a>.',
     faqs:[
-      {q:'How do I measure for crown molding?',a:'Add up the length of all the walls in the room (the ceiling perimeter), then add about 12% for waste.'},
-      {q:'Why does crown waste more than baseboard?',a:'The compound miter cuts at corners are harder to get right, so extra material saves a second trip.'}
+      {q:'How do I measure for crown molding?',a:'Add every wall length at ceiling height to get the perimeter, then add an allowance for miter cuts before converting the total to the stock lengths you can buy.'},
+      {q:'How many crown molding pieces should I buy?',a:'Divide the waste-adjusted linear feet by the length of one piece sold by your supplier and round up. Account for long unbroken runs and outside corners that cannot use short offcuts.'},
+      {q:'Why does crown molding waste more than baseboard?',a:'Crown is cut at compound angles, so corners need longer setup cuts and mistakes can consume more of a board than straight baseboard cuts.'}
     ]
   }
 });
