@@ -2259,8 +2259,8 @@ set('cost',(Mp>0||Pp>0)?money(Ln*Mp+posts*Pp):'—');`,
   content:{
     intro:'It divides your total fence length by the post spacing to get the number of line posts (plus one extra end post), then sets the chain link fabric and top rail footage equal to the total run length.',
     example:'<strong>Worked example — a 100&nbsp;ft fence line at 10&nbsp;ft post spacing:</strong><br>100 ÷ 10 = 10 sections → <strong>11 posts</strong>, plus 100&nbsp;ft of mesh fabric and 100&nbsp;ft of top rail.',
-    h3:'Don&rsquo;t forget corner, end & gate posts',
-    p:'The spacing above covers line posts only. Corners, ends, and gate openings need heavier terminal posts set in larger concrete footings — add those separately before ordering.',
+    h3:'Plan the gate opening before ordering fabric',
+    p:'Subtract the clear gate width from the fence run when you order mesh and top rail; the opening is not covered by fabric. Each gate uses two terminal posts, and corners and ends need terminal posts too. Do not assume a 100 ft fabric roll can cover a 100 ft run with a gate: reserve the opening and check the usable roll length before buying. Size the concrete footings separately with the <a href="/post-hole-calculator">post-hole calculator</a>.',
     faqs:[
       {q:'How far apart should chain link fence posts be?',a:'Line posts are typically spaced <strong>8–10 ft</strong> apart, with terminal posts at every corner, end, and gate.'},
       {q:'How much does chain link fencing cost per foot?',a:'Materials alone usually run <strong>$6–$12 per linear foot</strong> for standard residential-height fabric, before installation labor.'}
