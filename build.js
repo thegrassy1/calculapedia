@@ -25,7 +25,8 @@ C.push({
   title:'Concrete Calculator — How Much Concrete Do I Need? (Yards & Bags)',
   desc:'Concrete slab calculator for patios, sheds, and footings. Estimate cubic yards, 60 lb and 80 lb bags, and planning cost with a 10% waste allowance.',
   h1:'Concrete Calculator', sub:'How much concrete do you need? Enter your dimensions for cubic yards, bags, and cost.',
-  buy:'Shop concrete mix & bags →',
+  buy:"concrete finishing floats",
+  buyingTip:"Compare the bag yield in cubic feet with your slab volume. For a truck delivery, ask about minimum loads and short-load fees before comparing prices.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'10',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -68,7 +69,8 @@ C.push({
   title:'Mulch Calculator — How Much Mulch Do I Need? (Bags & Yards)',
   desc:'Free mulch calculator. Enter your bed size and depth for cubic yards, 2 cu ft bags, and estimated cost. Instant, no signup.',
   h1:'Mulch Calculator', sub:'How much mulch do you need? Enter your bed size and depth for yards, bags, and cost.',
-  buy:'Shop mulch by the bag →',
+  buy:"garden mulch",
+  buyingTip:"Divide the volume in cubic feet by the volume printed on one bag. Compare the rounded bag total with a delivered bulk quote.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'5',step:'0.1'},
@@ -104,7 +106,8 @@ C.push({
   title:'Gravel Calculator for Driveways & Paths | Tons & Yards',
   desc:'Calculate gravel for a driveway, path, or drainage project. Estimate cubic yards and tons, then confirm your supplier’s product weight and delivery minimum.',
   h1:'Gravel Calculator', sub:'Estimate cubic yards and tons for a driveway, path, or drainage project before confirming the supplier’s product weight.',
-  buy:'Find gravel & landscaping stone →',
+  buy:"gravel stabilization grids",
+  buyingTip:"Ask the local yard for the density of the exact stone grade. For a grid installation, check the specified stone size before ordering.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -141,7 +144,8 @@ C.push({
   title:'Paint Calculator: How Much Paint for a Room? (Gallons & Coats)',
   desc:'Calculate paint for a room from wall size, coats, doors, and windows. Get gallons to buy plus practical coverage, primer, and purchase-planning guidance.',
   h1:'Paint Calculator', sub:'How much paint do you need? Enter your room size, coats, and openings.',
-  buy:'Shop interior paint →',
+  buy:"paint rollers and trays",
+  buyingTip:"Compare gallons for all coats with the coverage on the can. Choose a roller nap suited to the surface texture.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -182,7 +186,8 @@ C.push({
   title:'Tile Overage Calculator: How Much Extra Tile? (Boxes)',
   desc:'How much overage for tile do you need? Calculate whole boxes and use 10%, 15%, or 20% extra for cuts and breakage on floors, walls, bathrooms, and showers.',
   h1:'Tile Overage Calculator: How Much Extra Tile Do I Need?', sub:'Calculate tile quantity, square footage, waste allowance, boxes, and cost for floors and walls.',
-  buy:'Shop floor & wall tile →',
+  buy:"tile spacers",
+  buyingTip:"Round up to whole boxes using their square footage. Match the spacer width to your planned grout joint and verify the tile lot numbers.",
   inputs:[
     {id:'len',label:'Area length',hint:'(feet)',value:'10',step:'0.1'},
     {id:'wid',label:'Area width',hint:'(feet)',value:'10',step:'0.1'},
@@ -241,7 +246,8 @@ C.push({
   title:'Drywall Calculator: How Many Sheets Do I Need? (Walls & Ceiling)',
   desc:'Calculate drywall sheets for room walls, then plan ceiling sheets separately. Includes a 10% cut allowance, sheet-size guidance, and material-only cost estimate.',
   h1:'Drywall Calculator', sub:'Estimate wall sheets first, then plan ceiling sheets as a separate area.',
-  buy:'Shop drywall sheets →',
+  buy:"drywall screws",
+  buyingTip:"Sketch sheet seams before choosing sheet lengths. Match fasteners to the framing material and panel thickness.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -278,7 +284,8 @@ C.push({
   title:'Sod Calculator — How Much Sod Do I Need? (Rolls & Pallets)',
   desc:'Free sod calculator. Enter your lawn size to find square feet, rolls, and pallets of sod needed, plus estimated cost.',
   h1:'Sod Calculator', sub:'How much sod do you need? Enter your lawn size for rolls, pallets, and cost.',
-  buy:'Find sod & turf suppliers →',
+  buy:"sod knives",
+  buyingTip:"Ask a local grower for square feet per pallet and confirm the delivery date. Allow for offcuts along curved beds.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'40',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'25',step:'0.1'},
@@ -313,7 +320,8 @@ C.push({
   title:'Topsoil Calculator — How Much Topsoil Do I Need? (Yards & Bags)',
   desc:'Free topsoil calculator. Enter area and depth for cubic yards, 40lb bags, and estimated cost. Instant, no signup.',
   h1:'Topsoil Calculator', sub:'How much topsoil do you need? Enter area and depth for yards, bags, and cost.',
-  buy:'Shop topsoil & garden soil →',
+  buy:"bagged topsoil",
+  buyingTip:"Confirm whether the yard sells loose or screened soil. For small areas, compare bag sizes in cubic feet.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -349,7 +357,8 @@ C.push({
   title:'Fence Calculator — How Many Posts and Panels Do I Need?',
   desc:'Free fence calculator. Enter your fence length and panel width for the number of panels, posts, and estimated cost.',
   h1:'Fence Calculator', sub:'How much fencing do you need? Enter your run length for panels, posts, and cost.',
-  buy:'Shop fencing & posts →',
+  buy:"fence post caps",
+  buyingTip:"Count gate and corner posts once. Measure the actual post top before choosing caps, since nominal sizes can differ.",
   inputs:[
     {id:'length',label:'Total fence length',hint:'(feet)',value:'100',step:'1'},
     {id:'panel',label:'Panel / section width',hint:'(feet)',value:'8',step:'0.5'},
@@ -385,7 +394,8 @@ C.push({
   title:'Deck Board Calculator — How Many Deck Boards Do I Need? (With Spacing & Waste)',
   desc:'Calculate how many deck boards you need from deck size, actual board width, board length, spacing, and a 10% waste allowance. Includes linear feet and a purchase-planning example.',
   h1:'Deck Board Calculator', sub:'How many deck boards do you need? Enter your deck and board size.',
-  buy:'Shop decking boards →',
+  buy:"deck board spacers",
+  buyingTip:"Plan board lengths by row before ordering. Check the decking maker’s gap specification before picking spacers.",
   inputs:[
     {id:'len',label:'Deck length',hint:'(feet)',value:'16',step:'0.1'},
     {id:'wid',label:'Deck width',hint:'(feet)',value:'12',step:'0.1'},
@@ -422,7 +432,8 @@ C.push({
   title:'Flooring Calculator: How Many Boxes Do I Need? (With Waste)',
   desc:'Calculate flooring boxes from room size and box coverage. Use a 10% waste allowance for a straight layout, round up to whole boxes, and plan purchases by product lot.',
   h1:'Flooring Calculator', sub:'Estimate flooring boxes from room size and the coverage printed on the product box.',
-  buy:'Shop laminate & vinyl flooring →',
+  buy:"flooring installation kits",
+  buyingTip:"Round up to full cartons and check whether the boards already have an attached pad. Match the tapping block to the edge profile.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'10',step:'0.1'},
@@ -459,7 +470,8 @@ C.push({
   title:'Carpet Calculator — How Much Carpet Do I Need? (Square Yards)',
   desc:'Free carpet calculator. Enter your room size for square feet, square yards, and estimated cost. Instant, no signup.',
   h1:'Carpet Calculator', sub:'How much carpet do you need? Enter your room size for square yards and cost.',
-  buy:'Shop carpet & padding →',
+  buy:"carpet seam tape",
+  buyingTip:"Lay out roll widths in one pile direction. Confirm seam locations and backing compatibility before buying tape.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'15',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -494,7 +506,8 @@ C.push({
   title:'Paver Calculator — How Many Pavers Do I Need? (Patios and Walkways)',
   desc:'Paver calculator for patios and walkways. Enter area and paver size to estimate pavers with a 5% cut allowance, then plan a compacted gravel base and 1-inch bedding layer.',
   h1:'Paver Calculator', sub:'How many pavers do you need? Enter your area and paver size.',
-  buy:'Shop pavers & edging →',
+  buy:"paver edging kits",
+  buyingTip:"Measure the exposed perimeter separately for restraints. For example, a 10 by 12 foot patio against a 12 foot wall has 32 exposed feet.",
   inputs:[
     {id:'len',label:'Area length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Area width',hint:'(feet)',value:'10',step:'0.1'},
@@ -529,7 +542,8 @@ C.push({
   title:'Sand Calculator — How Much Sand Do I Need? (Tons & Yards)',
   desc:'Free sand calculator for paver bases, sandboxes and fill. Enter area and depth for cubic yards, tons, and estimated cost.',
   h1:'Sand Calculator', sub:'How much sand do you need? Enter the area and depth for cubic yards, tons, and cost.',
-  buy:'Shop sand & paver base →',
+  buy:"paver screed rails",
+  buyingTip:"Confirm the sand grade with your supplier. Pick rails for the bedding depth, excluding the compacted base underneath.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -565,7 +579,8 @@ C.push({
   title:'Asphalt Calculator — How Much Asphalt Do I Need? (Tons)',
   desc:'Free asphalt calculator for driveways and lots. Enter area and thickness for tons of hot mix asphalt needed and estimated cost.',
   h1:'Asphalt Calculator', sub:'How much asphalt do you need? Enter area and thickness for tons and cost.',
-  buy:'Find asphalt suppliers →',
+  buy:"driveway marking flags",
+  buyingTip:"Mark the paving boundary before requesting local quotes. Compare bids using the same compacted thickness and base preparation.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'40',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'12',step:'0.1'},
@@ -601,7 +616,8 @@ C.push({
   title:'Roof Shingle Calculator: Bundles, Squares & Waste',
   desc:'Calculate roof shingle bundles and roofing squares from footprint and pitch. Includes a 10% waste allowance and a practical material-planning guide.',
   h1:'Roofing Calculator', sub:'How many shingles do you need? Enter your roof size and pitch.',
-  buy:'Shop roofing shingles →',
+  buy:"roofing underlayment",
+  buyingTip:"Compare net roll coverage after overlaps with roof area. Check whether the quote includes starter strips and ridge caps.",
   inputs:[
     {id:'len',label:'Roof length',hint:'(feet, footprint)',value:'40',step:'0.1'},
     {id:'wid',label:'Roof width',hint:'(feet, footprint)',value:'30',step:'0.1'},
@@ -638,7 +654,8 @@ C.push({
   title:'Brick Calculator — How Many Bricks Do I Need?',
   desc:'Free brick calculator. Enter your wall size to find how many standard bricks you need, with waste allowance and estimated cost.',
   h1:'Brick Calculator', sub:'How many bricks do you need? Enter your wall size.',
-  buy:'Shop bricks & mortar →',
+  buy:"brick joint tools",
+  buyingTip:"Check the actual brick dimensions and joint width against your estimate. Pick a jointer for the specified joint profile.",
   inputs:[
     {id:'len',label:'Wall length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'height',label:'Wall height',hint:'(feet)',value:'8',step:'0.1'},
@@ -671,7 +688,8 @@ C.push({
   title:'Concrete Block Calculator — How Many Blocks Do I Need?',
   desc:'Free concrete block (cinder block) calculator. Enter your wall size for the number of 8×16 blocks needed, with waste and cost.',
   h1:'Concrete Block Calculator', sub:'How many blocks do you need? Enter your wall size.',
-  buy:'Shop concrete blocks →',
+  buy:"masonry line blocks",
+  buyingTip:"Count corner, cap and specialty blocks separately from the standard units. Check that line blocks fit the units you selected.",
   inputs:[
     {id:'len',label:'Wall length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'height',label:'Wall height',hint:'(feet)',value:'8',step:'0.1'},
@@ -704,7 +722,8 @@ C.push({
   title:'Deck Stain Calculator — How Much Stain Do I Need?',
   desc:'Free deck stain calculator. Enter your deck size and coats for the gallons of stain needed and estimated cost.',
   h1:'Deck Stain Calculator', sub:'How much stain do you need? Enter your deck size and coats.',
-  buy:'Shop deck stain & sealer →',
+  buy:"deck stain applicator pads",
+  buyingTip:"Check the label for coat count and coverage on weathered wood. Confirm the applicator is compatible with the stain.",
   inputs:[
     {id:'len',label:'Deck length',hint:'(feet)',value:'16',step:'0.1'},
     {id:'wid',label:'Deck width',hint:'(feet)',value:'12',step:'0.1'},
@@ -738,7 +757,8 @@ C.push({
   title:'Grass Seed Calculator — How Much Grass Seed Do I Need? (By Grass Type)',
   desc:'Free grass seed calculator. Pick your grass type (tall fescue, ryegrass, Kentucky bluegrass, bahia) and lawn size for the pounds of seed needed — new lawn or overseeding.',
   h1:'Grass Seed Calculator', sub:'How much grass seed do you need? Pick your grass type and lawn size.',
-  buy:'Shop grass seed →',
+  buy:"lawn grass seed",
+  buyingTip:"Compare the label rate for new lawns with the overseeding rate. Choose the rate for your project before rounding to whole bags.",
   inputs:[
     {id:'len',label:'Lawn length',hint:'(feet)',value:'50',step:'0.1'},
     {id:'wid',label:'Lawn width',hint:'(feet)',value:'40',step:'0.1'},
@@ -776,7 +796,8 @@ C.push({
   title:'Plywood Calculator — How Many Sheets of Plywood Do I Need?',
   desc:'Free plywood calculator for subfloor and sheathing. Enter the area for the number of 4×8 sheets needed, with waste and cost.',
   h1:'Plywood Calculator', sub:'How much plywood do you need? Enter the area to cover.',
-  buy:'Shop plywood & OSB →',
+  buy:"plywood cutting guides",
+  buyingTip:"Map cuts onto sheets with the required grain direction. Leave room for blade width between adjacent pieces.",
   inputs:[
     {id:'len',label:'Area length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Area width',hint:'(feet)',value:'12',step:'0.1'},
@@ -809,7 +830,8 @@ C.push({
   title:'Baseboard Calculator: Linear Feet, Waste & Board Lengths',
   desc:'Baseboard calculator for linear feet of trim. Subtract doorway openings, add 10% waste, and plan stock lengths before buying molding.',
   h1:'Baseboard Calculator', sub:'How much baseboard do you need? Enter your room size and doorways.',
-  buy:'Shop baseboard & trim →',
+  buy:"baseboard trim cutting guides",
+  buyingTip:"List continuous wall lengths before choosing stock sizes. A single 11 foot run may need a 12 foot stick to avoid a joint.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -845,7 +867,8 @@ C.push({
   title:'Pool Volume Calculator — How Many Gallons Is My Pool?',
   desc:'Free pool volume calculator. Enter your pool size and average depth to find how many gallons of water it holds.',
   h1:'Pool Volume Calculator', sub:'How many gallons is your pool? Enter the size and average depth.',
-  buy:'Shop pool chemicals →',
+  buy:"pool water test kits",
+  buyingTip:"Check your pool volume against the original specifications if available. Choose a test kit for your sanitizer system before buying treatments.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'32',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'16',step:'0.1'},
@@ -878,7 +901,8 @@ C.push({
   title:'Excavation Calculator — How Many Cubic Yards of Dirt?',
   desc:'Free excavation / dirt calculator. Enter area and depth for the cubic yards of soil to dig out or haul away, plus truckloads and cost.',
   h1:'Excavation Calculator', sub:'How much dirt are you digging? Enter area and depth for cubic yards and truckloads.',
-  buy:'Find dirt hauling services →',
+  buy:"measuring wheels",
+  buyingTip:"Mark and measure separate sections of the dig. Ask haulers whether they price excavated loose volume or in-place volume.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'20',step:'0.1'},
@@ -914,7 +938,8 @@ C.push({
   title:'Wallpaper Calculator — How Many Rolls of Wallpaper Do I Need?',
   desc:'Free wallpaper calculator. Enter your room size and roll coverage for the number of rolls needed, with waste and estimated cost.',
   h1:'Wallpaper Calculator', sub:'How much wallpaper do you need? Enter your room size and roll type.',
-  buy:'Shop wallpaper →',
+  buy:"wallpaper smoothing tools",
+  buyingTip:"Use the pattern repeat to count full strips per roll. Confirm the packaged roll length and match dye lots.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -949,7 +974,8 @@ C.push({
   title:'Insulation Calculator — Bags &amp; Batts by R-Value Coverage',
   desc:'Calculate insulation bags or batt packs by square footage and R-value coverage. Plan attic and wall insulation quantities, rounding, and cost.',
   h1:'Insulation Calculator', sub:'Calculate bags or batt packs from your net area and the package coverage for the R-value you plan to install.',
-  buy:'Shop insulation →',
+  buy:"insulation support wires",
+  buyingTip:"Measure cavity width and depth before selecting a product. Check the span of supports against the actual joist spacing.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'30',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'25',step:'0.1'},
@@ -985,7 +1011,8 @@ C.push({
   title:'Crown Molding Calculator — Linear Feet, Stock Lengths &amp; Waste',
   desc:'Calculate crown molding linear feet, add a practical miter waste allowance, and plan whole stock lengths for a room.',
   h1:'Crown Molding Calculator', sub:'Estimate ceiling perimeter, add a miter-cut allowance, then convert the result into the stock lengths your supplier carries.' ,
-  buy:'Shop crown molding →',
+  buy:"crown molding cutting jigs",
+  buyingTip:"List inside and outside corners separately. Match the jig to the spring angle of the molding profile.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'14',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -1021,7 +1048,8 @@ C.push({
   title:'Stud Calculator — How Many Studs Do I Need to Frame a Wall?',
   desc:'Free wall stud calculator. Enter the wall length and stud spacing for the number of studs and plate lumber needed, plus cost.',
   h1:'Wall Stud Calculator', sub:'How many studs do you need? Enter the wall length and spacing.',
-  buy:'Shop framing lumber →',
+  buy:"framing layout tools",
+  buyingTip:"Separate common studs from extras for corners and openings. Match the layout tool to the specified on-center spacing.",
   inputs:[
     {id:'len',label:'Wall length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'spacing',label:'Stud spacing',type:'select',options:[{v:'16',t:'16 in on center',sel:true},{v:'24',t:'24 in on center'}]},
@@ -1054,7 +1082,8 @@ C.push({
   title:'Mortar Calculator — How Many Bags of Mortar Do I Need?',
   desc:'Free mortar calculator. Enter the number of bricks or blocks for the bags of mortar mix needed and estimated cost.',
   h1:'Mortar Calculator', sub:'How much mortar do you need? Enter your brick or block count.',
-  buy:'Shop mortar mix →',
+  buy:"masonry mortar mixing tubs",
+  buyingTip:"Check whether the mix includes sand. Compare finished yield per bag using the planned joint thickness.",
   inputs:[
     {id:'count',label:'Number of units',hint:'(bricks or blocks)',value:'500',step:'1'},
     {id:'type',label:'Unit type',type:'select',options:[{v:'brick',t:'Bricks',sel:true},{v:'block',t:'Concrete blocks'}]},
@@ -1087,7 +1116,8 @@ C.push({
   title:'Rebar Calculator — How Much Rebar Do I Need for a Slab?',
   desc:'Free rebar calculator. Enter your slab size and grid spacing for the linear feet of rebar and number of bars needed.',
   h1:'Rebar Calculator', sub:'How much rebar do you need? Enter your slab size and grid spacing.',
-  buy:'Shop rebar →',
+  buy:"rebar tie wire",
+  buyingTip:"Count intersections separately from bar length. Use the project schedule for tie spacing, laps and support requirements.",
   inputs:[
     {id:'len',label:'Slab length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Slab width',hint:'(feet)',value:'12',step:'0.1'},
@@ -1124,7 +1154,8 @@ C.push({
   title:'Retaining Wall Calculator — How Many Blocks Do I Need?',
   desc:'Free retaining wall block calculator. Enter wall length, height and block size for the number of blocks, courses, and cost.',
   h1:'Retaining Wall Calculator', sub:'How many blocks do you need? Enter your wall size and block size.',
-  buy:'Shop retaining wall block →',
+  buy:"retaining wall drainage fabric",
+  buyingTip:"Order caps by wall length and blocks by face area. Check the wall system’s drainage details before choosing fabric.",
   inputs:[
     {id:'len',label:'Wall length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'height',label:'Wall height',hint:'(feet)',value:'3',step:'0.1'},
@@ -1161,7 +1192,8 @@ C.push({
   title:'How Much Compost Do I Need? Compost Calculator for Yards & Bags',
   desc:'Find how much compost you need for a garden bed in cubic yards or bags. Choose your bag\'s volume, enter bed size and depth, then compare bulk and bagged volume.',
   h1:'How Much Compost Do I Need? Calculator', sub:'Calculate compost volume for a bed, then compare bulk cubic yards with bagged coverage.',
-  buy:'Shop compost →',
+  buy:"garden compost",
+  buyingTip:"Compare cubic feet per bag with your total. Check whether the product is a soil amendment or a ready-to-plant mix.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -1202,7 +1234,8 @@ C.push({
   title:'Raised Bed Soil Calculator — How Much Soil to Fill a Raised Bed?',
   desc:'Free raised bed soil calculator. Enter your bed length, width and depth for the cubic feet, bags, and cost of soil to fill it.',
   h1:'Raised Bed Soil Calculator', sub:'How much soil do you need? Enter your raised bed size.',
-  buy:'Shop raised bed soil →',
+  buy:"raised bed soil mix",
+  buyingTip:"Measure the interior fill height after accounting for existing soil. Price each blend component separately if mixing your own.",
   inputs:[
     {id:'len',label:'Bed length',hint:'(feet)',value:'4',step:'0.1'},
     {id:'wid',label:'Bed width',hint:'(feet)',value:'4',step:'0.1'},
@@ -1238,7 +1271,8 @@ C.push({
   title:'Fertilizer Calculator — How Much Fertilizer Do I Need for My Lawn?',
   desc:'Free lawn fertilizer calculator. Enter your lawn size and bag coverage for the number of bags needed and estimated cost.',
   h1:'Fertilizer Calculator', sub:'How much fertilizer do you need? Enter your lawn size and bag coverage.',
-  buy:'Shop lawn fertilizer →',
+  buy:"lawn spreaders",
+  buyingTip:"Check the bag’s stated coverage for your application rate. Look for a spreader with settings listed for that product.",
   inputs:[
     {id:'len',label:'Lawn length',hint:'(feet)',value:'60',step:'0.1'},
     {id:'wid',label:'Lawn width',hint:'(feet)',value:'40',step:'0.1'},
@@ -1272,7 +1306,8 @@ C.push({
   title:'Asphalt Driveway Sealer Calculator — Gallons, Coats & 5-Gal Pails',
   desc:'Calculate asphalt driveway sealer gallons and 5-gallon pails by area and coats. Check label coverage, plan thin coats, and estimate material cost.',
   h1:'Driveway Sealer Calculator: Gallons & Cost', sub:'Calculate driveway area, gallons of sealer, number of coats, and estimated cost.',
-  buy:'Shop driveway sealer →',
+  buy:"driveway sealer squeegees",
+  buyingTip:"Compare the label coverage for rough and smooth pavement. Check which applicator the sealer manufacturer recommends.",
   inputs:[
     {id:'len',label:'Driveway length',hint:'(feet)',value:'40',step:'0.1'},
     {id:'wid',label:'Driveway width',hint:'(feet)',value:'12',step:'0.1'},
@@ -1313,7 +1348,8 @@ C.push({
   title:'Gutter Calculator — How Much Gutter and Downspouts Do I Need?',
   desc:'Free gutter calculator. Enter your roofline length for the linear feet of gutter, number of downspouts, and estimated cost.',
   h1:'Gutter Calculator', sub:'How much gutter do you need? Enter the roofline length.',
-  buy:'Shop gutters & downspouts →',
+  buy:"gutter hangers",
+  buyingTip:"Count runs, ends and corners separately. Match hanger shape and width to the gutter profile.",
   inputs:[
     {id:'length',label:'Total roofline length',hint:'(feet)',value:'120',step:'1'},
     {id:'price',label:'Price per linear foot',hint:'(optional, $)',value:'6',step:'0.5'}
@@ -1345,7 +1381,8 @@ C.push({
   title:'Stair Calculator — How Many Steps Do I Need? (Risers & Treads)',
   desc:'Free stair calculator. Enter your total rise to get the number of steps, the exact riser height, treads, and total run.',
   h1:'Stair Calculator', sub:'How many steps do you need? Enter the total height to climb.',
-  buy:'Shop stair stringers & treads →',
+  buy:"stair tread measuring gauges",
+  buyingTip:"Check the finished width of each tread between the side walls. Verify that the gauge can span the widest step.",
   inputs:[
     {id:'rise',label:'Total rise',hint:'(inches, floor to floor)',value:'108',step:'0.25'},
     {id:'ideal',label:'Target riser height',hint:'(inches)',value:'7.5',step:'0.25'},
@@ -1380,7 +1417,8 @@ C.push({
   title:'Baluster Calculator — How Many Balusters Do I Need?',
   desc:'Free baluster (spindle) calculator. Enter your railing length and spacing for the number of balusters needed and cost.',
   h1:'Baluster Calculator', sub:'How many balusters do you need? Enter the railing length and spacing.',
-  buy:'Shop balusters & spindles →',
+  buy:"baluster connectors",
+  buyingTip:"Check whether each baluster needs one or two connectors. Match the connector angle to level rails or stair rails.",
   inputs:[
     {id:'len',label:'Railing length',hint:'(feet)',value:'16',step:'0.1'},
     {id:'spacing',label:'Spacing on center',hint:'(inches)',value:'4.5',step:'0.25'},
@@ -1413,7 +1451,8 @@ C.push({
   title:'River Rock Calculator — How Much River Rock Do I Need? (Tons)',
   desc:'Free river rock calculator for landscaping. Enter area and depth for cubic yards, tons, and the estimated cost of decorative stone.',
   h1:'River Rock Calculator', sub:'How much river rock do you need? Enter the area and depth.',
-  buy:'Shop river rock & landscape stone →',
+  buy:"decorative river rock",
+  buyingTip:"Compare stone sizes with the planned layer depth. Ask for the actual weight per yard before comparing bulk and bag prices.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'15',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -1449,7 +1488,8 @@ C.push({
   title:'Underlayment Calculator — How Much Floor Underlayment Do I Need?',
   desc:'Free flooring underlayment calculator. Enter your room size and roll coverage for the number of rolls needed and cost.',
   h1:'Underlayment Calculator', sub:'How much underlayment do you need? Enter your room size and roll coverage.',
-  buy:'Shop floor underlayment →',
+  buy:"floor underlayment rolls",
+  buyingTip:"Check the flooring warranty for permitted pad thickness. Subtract required seam overlaps from usable roll width.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'12',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'10',step:'0.1'},
@@ -1483,7 +1523,8 @@ C.push({
   title:'Potting Soil Calculator — How Much Potting Mix Do I Need?',
   desc:'Free potting soil calculator. Enter your pot size and count for the cubic feet and dry quarts of potting mix needed.',
   h1:'Potting Soil Calculator', sub:'How much potting mix do you need? Enter your pot size and how many.',
-  buy:'Shop potting mix →',
+  buy:"potting mix",
+  buyingTip:"Use the container’s internal dimensions and allow watering space at the rim. Compare bags in the same volume units.",
   inputs:[
     {id:'diam',label:'Pot diameter',hint:'(inches)',value:'12',step:'0.5'},
     {id:'height',label:'Pot height',hint:'(inches)',value:'10',step:'0.5'},
@@ -1519,7 +1560,8 @@ C.push({
   title:'Thinset Mortar Calculator — 50 lb Bags Needed by Trowel Size',
   desc:'Calculate 50 lb thinset mortar bags for tile floors, walls, and showers. Choose a trowel size, check coverage, and plan material cost.',
   h1:'Thinset Mortar Calculator: Bags & Coverage', sub:'Calculate 50 lb thinset bags from tile area and trowel size, with coverage and cost.',
-  buy:'Shop thinset mortar →',
+  buy:"notched tile trowels",
+  buyingTip:"Check bag coverage for the selected notch size. Larger notches can reduce the square feet covered by each bag.",
   inputs:[
     {id:'len',label:'Area length',hint:'(feet)',value:'10',step:'0.1'},
     {id:'wid',label:'Area width',hint:'(feet)',value:'10',step:'0.1'},
@@ -1560,7 +1602,8 @@ C.push({
   title:'Vinyl Siding Calculator — How Much Vinyl Siding Do I Need? (Squares)',
   desc:'Free vinyl siding calculator. Enter your wall dimensions for the squares of siding needed, with waste allowance and estimated cost.',
   h1:'Vinyl Siding Calculator', sub:'How much vinyl siding do you need? Enter your wall size for squares and cost.',
-  buy:'Shop vinyl siding →',
+  buy:"vinyl siding tools",
+  buyingTip:"Count trim channels separately by length around openings. Match removal tools to the panel lock profile.",
   inputs:[
     {id:'len',label:'Total wall length',hint:'(feet, all sides)',value:'120',step:'1'},
     {id:'height',label:'Average wall height',hint:'(feet)',value:'9',step:'0.1'},
@@ -1597,7 +1640,8 @@ C.push({
   title:'Landscape Fabric Calculator: How Much Weed Barrier Do I Need?',
   desc:'Calculate landscape fabric and weed barrier rolls for garden beds and gravel paths. Account for overlap, roll coverage, square feet, and an estimated cost.',
   h1:'Landscape Fabric Calculator: Rolls & Square Feet', sub:'Calculate weed barrier coverage, rolls needed, overlap, and estimated cost for beds and paths.',
-  buy:'Shop landscape fabric →',
+  buy:"landscape fabric rolls",
+  buyingTip:"Compare full strips after overlap. A wider roll can cover the same bed with fewer seams and staples.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'10',step:'0.1'},
@@ -1641,7 +1685,8 @@ C.push({
   title:'Post Hole Calculator — How Many Bags of Concrete for Fence Posts?',
   desc:'Calculate 50 lb concrete bags for fence and deck post holes. Enter hole count, diameter, and concrete-fill depth for a practical material estimate.',
   h1:'Post Hole Calculator', sub:'How much concrete for your fence posts? Enter hole count, size, and concrete-fill depth.',
-  buy:'Shop concrete mix →',
+  buy:"post hole diggers",
+  buyingTip:"Check the planned hole diameter against the tool width. Use local supplier yields to convert the concrete volume to bags.",
   inputs:[
     {id:'holes',label:'Number of post holes',hint:'',value:'10',step:'1'},
     {id:'diam',label:'Hole diameter',hint:'(inches)',value:'10',step:'1'},
@@ -1678,7 +1723,8 @@ C.push({
   title:'Board Foot Calculator (Lumber Cost & Hardwood Formula)',
   desc:'Calculate board feet for hardwood lumber using rough thickness, actual width, length, quantity, and a cut-list waste allowance to estimate material and cost.',
   h1:'Board Foot Calculator', sub:'How many board feet of lumber do you need? Enter board dimensions, quantity, and a waste allowance.',
-  buy:'Shop dimensional lumber →',
+  buy:"lumber moisture meters",
+  buyingTip:"Compare quotes on the same rough or surfaced thickness basis. Check that the meter supports the wood species you plan to buy.",
   inputs:[
     {id:'thick',label:'Thickness (rough)',hint:'(inches)',value:'1',step:'0.25'},
     {id:'wid',label:'Width (actual)',hint:'(inches)',value:'6',step:'0.25'},
@@ -1722,7 +1768,8 @@ C.push({
   title:'Drop Ceiling Tile Calculator — How Many 2×2 or 2×4 Tiles Do I Need?',
   desc:'Free drop ceiling tile calculator for 2×2 and 2×4 acoustic tiles. Enter room size for tiles, boxes, a 10% waste allowance, and an estimated cost.',
   h1:'Ceiling Tile Calculator', sub:'How many ceiling tiles do you need? Enter your room size and tile size.',
-  buy:'Shop acoustic ceiling tiles →',
+  buy:"acoustic ceiling tiles",
+  buyingTip:"Match the tile edge detail and dimensions to the grid. Count border cuts separately before rounding to cartons.",
   inputs:[
     {id:'len',label:'Room length',hint:'(feet)',value:'16',step:'0.1'},
     {id:'wid',label:'Room width',hint:'(feet)',value:'12',step:'0.1'},
@@ -1763,7 +1810,8 @@ C.push({
   title:'Stucco Calculator: How Many 80 lb Bags Do I Need? | Coverage',
   desc:'Estimate 80 lb stucco bags from net wall area, coat coverage, openings, and a 10% waste allowance before ordering material.',
   h1:'Stucco Calculator: Bags, Coverage & Cost', sub:'Calculate stucco material from wall area, coat type, coverage, and price per bag.',
-  buy:'Shop stucco mix →',
+  buy:"stucco finishing trowels",
+  buyingTip:"Price base and finish coats separately using their own bag yields. Match the float or trowel to your finish sample.",
   inputs:[
     {id:'len',label:'Total wall length',hint:'(feet)',value:'60',step:'0.5'},
     {id:'height',label:'Wall height',hint:'(feet)',value:'9',step:'0.1'},
@@ -1808,7 +1856,8 @@ C.push({
   title:'Grout Calculator — How Many Bags of Grout Do I Need?',
   desc:'Free grout calculator. Enter your tile size, grout joint width, and area for the number of 25 lb bags needed and estimated cost.',
   h1:'Grout Calculator', sub:'How much grout do you need? Enter your tile size and joint width for bags and cost.',
-  buy:'Shop tile grout →',
+  buy:"tile grout floats",
+  buyingTip:"Check joint width and tile finish against the grout label. Choose a compatible float for cement or epoxy grout.",
   inputs:[
     {id:'area',label:'Area to tile',hint:'(square feet)',value:'100',step:'1'},
     {id:'tile',label:'Tile size',type:'select',options:[
@@ -1856,7 +1905,8 @@ C.push({
   title:'Caulk Calculator — Estimate 10 oz Tubes by Linear Feet & Bead Size',
   desc:'Caulk estimator for windows, doors, trim, and siding. Enter linear feet and bead size to estimate 10 oz tubes, coverage, and project cost. Includes backer-rod planning guidance.',
   h1:'Caulk Calculator', sub:'How much caulk do you need? Enter the linear feet and bead size for tubes and cost.',
-  buy:'Shop caulk & sealant →',
+  buy:"caulking guns",
+  buyingTip:"Check the cartridge volume before rounding up. A gun for standard cartridges may not fit larger tubes or foil packs.",
   inputs:[
     {id:'feet',label:'Linear feet to caulk',hint:'(feet)',value:'40',step:'1'},
     {id:'bead',label:'Bead diameter',type:'select',options:[
@@ -1897,7 +1947,8 @@ C.push({
   title:'Epoxy Floor Calculator — How Much Epoxy Do I Need for My Garage?',
   desc:'Free epoxy floor coating calculator. Enter your floor size and number of coats for the gallons of epoxy needed and estimated cost.',
   h1:'Epoxy Floor Calculator', sub:'How much epoxy floor coating do you need? Enter your floor size for gallons and cost.',
-  buy:'Shop garage floor epoxy →',
+  buy:"garage floor epoxy kits",
+  buyingTip:"Check coverage at the specified film thickness. Verify whether the kit includes primer, flakes and a topcoat.",
   inputs:[
     {id:'len',label:'Floor length',hint:'(feet)',value:'20',step:'0.5'},
     {id:'wid',label:'Floor width',hint:'(feet)',value:'20',step:'0.5'},
@@ -1937,7 +1988,8 @@ C.push({
   title:'Joint Compound Calculator — How Much Drywall Mud Do I Need?',
   desc:'Free joint compound calculator. Enter your drywall area and number of coats for the pails of mud needed and estimated cost.',
   h1:'Joint Compound Calculator', sub:'How much joint compound do you need? Enter your drywall area for pails and cost.',
-  buy:'Shop joint compound →',
+  buy:"drywall taping knives",
+  buyingTip:"Separate bedding and finish coats when buying compound. A wider finishing knife helps feather the final joint.",
   inputs:[
     {id:'area',label:'Drywall area',hint:'(square feet)',value:'500',step:'10'},
     {id:'level',label:'Finish level',type:'select',options:[
@@ -1975,7 +2027,8 @@ C.push({
   title:'Artificial Turf Calculator — How Much Turf Do I Need?',
   desc:'Free artificial turf calculator. Enter your yard size and infill type for square feet of turf, infill bags, and estimated cost.',
   h1:'Artificial Turf Calculator', sub:'How much artificial turf do you need? Enter your yard size for turf, infill, and cost.',
-  buy:'Shop artificial turf →',
+  buy:"artificial turf seam tape",
+  buyingTip:"Keep the pile direction consistent when laying out rolls. Add up shared seam lengths to size the tape order.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.5'},
     {id:'wid',label:'Width',hint:'(feet)',value:'15',step:'0.5'},
@@ -2017,7 +2070,8 @@ C.push({
   title:'Landscape Edging Calculator — How Much Edging Do I Need?',
   desc:'Free landscape edging calculator. Enter your bed dimensions and edging type for linear feet, stakes, and estimated cost.',
   h1:'Landscape Edging Calculator', sub:'How much edging do you need? Enter your bed size for linear feet, stakes, and cost.',
-  buy:'Shop landscape edging →',
+  buy:"landscape edging kits",
+  buyingTip:"Measure curves with a flexible line. Check how many stakes and connectors come with each section.",
   inputs:[
     {id:'len',label:'Bed length',hint:'(feet)',value:'20',step:'0.5'},
     {id:'wid',label:'Bed width',hint:'(feet)',value:'10',step:'0.5'},
@@ -2059,7 +2113,8 @@ C.push({
   title:'Firewood Calculator — How Much Firewood Do I Need? (Cords)',
   desc:'Free firewood calculator. Enter your stack length, height and depth for cords, face cords, and estimated cost.',
   h1:'Firewood Calculator', sub:'How much firewood do you need? Enter your stack size for cords and cost.',
-  buy:'Shop firewood & wood stoves →',
+  buy:"firewood racks",
+  buyingTip:"Compare the internal stacked length, height and log depth with your order. A rack’s outside dimensions can overstate storage volume.",
   inputs:[
     {id:'len',label:'Stack length',hint:'(feet)',value:'8',step:'0.5'},
     {id:'height',label:'Stack height',hint:'(feet)',value:'4',step:'0.5'},
@@ -2095,7 +2150,8 @@ C.push({
   title:'Decomposed Granite Calculator — How Much DG Do I Need? (Tons & Yards)',
   desc:'Free decomposed granite calculator. Enter your area and depth for cubic yards, tons, and estimated cost.',
   h1:'Decomposed Granite Calculator', sub:'How much decomposed granite do you need? Enter your area and depth for yards, tons, and cost.',
-  buy:'Shop decomposed granite →',
+  buy:"landscape hand tampers",
+  buyingTip:"Ask the supplier how loose volume translates to your finished compacted depth. Compare hand tools with local rentals for large paths.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'20',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'5',step:'0.1'},
@@ -2132,7 +2188,8 @@ C.push({
   title:'Ice Melt Calculator — How Much Rock Salt Do I Need? (Bags & Cost)',
   desc:'Free ice melt calculator. Enter your area and application rate for pounds needed, 50lb bags, and estimated cost.',
   h1:'Ice Melt Calculator', sub:'How much rock salt or ice melt do you need? Enter your area for pounds, bags, and cost.',
-  buy:'Shop rock salt & ice melt →',
+  buy:"ice melt spreaders",
+  buyingTip:"Check the label rate for the surface and temperature. Match the spreader opening to the granule size.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'50',step:'1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'12',step:'1'},
@@ -2168,7 +2225,8 @@ C.push({
   title:'Riprap Calculator — How Much Rip Rap Do I Need? (Tons & Yards)',
   desc:'Free riprap calculator. Enter your area and depth for cubic yards, tons, and the estimated cost of erosion-control rock.',
   h1:'Riprap Calculator', sub:'How much riprap do you need? Enter your area and depth for yards, tons, and cost.',
-  buy:'Shop riprap & erosion control stone →',
+  buy:"geotextile filter fabric",
+  buyingTip:"Confirm the specified rock gradation with the quarry. Include overlaps and edge allowances when pricing the specified filter layer.",
   inputs:[
     {id:'len',label:'Length',hint:'(feet)',value:'30',step:'0.1'},
     {id:'wid',label:'Width',hint:'(feet)',value:'6',step:'0.1'},
@@ -2204,7 +2262,8 @@ C.push({
   title:'French Drain Calculator — How Much Gravel & Pipe Do I Need?',
   desc:'Free French drain calculator. Enter your trench length, width, and depth for gravel needed in tons, perforated pipe length, and estimated cost.',
   h1:'French Drain Calculator', sub:'How much gravel and pipe do you need? Enter your trench dimensions for tons, pipe, and cost.',
-  buy:'Shop drain gravel & perforated pipe →',
+  buy:"perforated drain pipe",
+  buyingTip:"Measure collection runs and solid outlet runs separately. Check fittings against the actual pipe diameter and wall type.",
   inputs:[
     {id:'len',label:'Trench length',hint:'(feet)',value:'50',step:'1'},
     {id:'wid',label:'Trench width',hint:'(inches)',value:'12',step:'1'},
@@ -2240,7 +2299,8 @@ C.push({
   title:'Chain Link Fence Calculator — How Many Posts & How Much Mesh?',
   desc:'Free chain link fence calculator. Enter your fence length and post spacing for the number of posts, mesh footage, and estimated cost.',
   h1:'Chain Link Fence Calculator', sub:'How many posts and how much mesh do you need? Enter your fence length and spacing.',
-  buy:'Shop chain link fencing & posts →',
+  buy:"chain link fence fittings",
+  buyingTip:"Separate terminal and line posts by diameter. Count gate hardware separately before buying fittings.",
   inputs:[
     {id:'len',label:'Total fence length',hint:'(feet)',value:'100',step:'1'},
     {id:'spacing',label:'Post spacing',hint:'(feet)',value:'10',step:'0.5'},
@@ -2276,7 +2336,8 @@ C.push({
   title:'Shiplap Calculator — How Much Shiplap Do I Need?',
   desc:'Free shiplap calculator. Enter your wall width, height, and board face width for total linear feet, number of boards, and estimated cost including waste.',
   h1:'Shiplap Calculator', sub:'How much shiplap do you need? Enter your wall size and board width for boards, linear feet, and cost.',
-  buy:'Shop shiplap boards →',
+  buy:"shiplap spacers",
+  buyingTip:"Use installed face width after the overlap. Check whether your boards already include a built-in reveal.",
   inputs:[
     {id:'wid',label:'Wall width',hint:'(feet)',value:'12',step:'0.1'},
     {id:'ht',label:'Wall height',hint:'(feet)',value:'8',step:'0.1'},
@@ -2314,7 +2375,8 @@ C.push({
   title:'Flagstone Calculator — How Much Flagstone Do I Need?',
   desc:'Free flagstone calculator. Enter your patio or walkway size and stone thickness for tons of flagstone needed, square feet to order, and estimated cost.',
   h1:'Flagstone Calculator', sub:'How much flagstone do you need? Enter your area and stone thickness for tons and cost.',
-  buy:'Shop flagstone →',
+  buy:"flagstone joint filler",
+  buyingTip:"Check stone coverage at your chosen joint spacing. Confirm that the filler supports the widest gap in your layout.",
   inputs:[
     {id:'len',label:'Area length',hint:'(feet)',value:'20',step:'0.5'},
     {id:'wid',label:'Area width',hint:'(feet)',value:'10',step:'0.5'},
@@ -2352,7 +2414,8 @@ C.push({
   title:'Pond Liner Calculator — What Size Pond Liner Do I Need?',
   desc:'Free pond liner calculator. Enter your pond length, width, depth, and overlap for the liner size to buy, pond volume in gallons, and estimated cost.',
   h1:'Pond Liner Calculator', sub:'What size liner do you need? Enter your pond dimensions for liner size, gallons, and cost.',
-  buy:'Shop pond liners →',
+  buy:"pond liners",
+  buyingTip:"Compare both required dimensions with the available sheet sizes. Enough total square footage can still leave one side too short.",
   inputs:[
     {id:'len',label:'Pond length',hint:'(feet)',value:'10',step:'0.5'},
     {id:'wid',label:'Pond width',hint:'(feet)',value:'8',step:'0.5'},
@@ -2535,14 +2598,17 @@ function socialMeta(title, desc, url){
 // Optional affiliate configuration. Set AMAZON_TAG in the Cloudflare Pages
 // build environment after joining the relevant affiliate program.
 const AMAZON_TAG = process.env.AMAZON_TAG || 'calculapedia-20';
+const AMAZON_DISCLOSURE = 'As an Amazon Associate I earn from qualifying purchases.';
 function shopUrl(c){
-  const query = encodeURIComponent(stripTags(c.name.replace(/ calculator$/i,'')) + ' supplies');
+  const query = encodeURIComponent(c.buy);
   const url = 'https://www.amazon.com/s?k=' + query;
   return AMAZON_TAG ? url + '&tag=' + encodeURIComponent(AMAZON_TAG) : url;
 }
 
 function relatedCalculators(c){
-  const related = C.filter(x=>x.slug!==c.slug && catOf(x.slug)===catOf(c.slug)).slice(0,4);
+  const group = C.filter(x=>catOf(x.slug)===catOf(c.slug));
+  const pos = group.indexOf(c);
+  const related = group.slice(pos+1).concat(group.slice(0,pos)).slice(0,4);
   if (!related.length) return '';
   return `<section class="content related">
     <h2>Related ${catOf(c.slug)} Calculators</h2>
@@ -2671,7 +2737,8 @@ const FOOTER = `<footer class="site">
   <div class="container">
     <nav class="foot-nav"><a href="/">Calculators</a> · <a href="/methodology">Methodology</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a></nav>
     <div>© <span id="yr"></span> Calculapedia — free project calculators.</div>
-    <div class="disclaimer">Estimates are for planning only. Always confirm quantities with your supplier or contractor before purchasing. Some links may be affiliate links.</div>
+    <div class="disclaimer">Estimates are for planning only. Always confirm quantities with your supplier or contractor before purchasing.</div>
+    <div class="associate-statement">${AMAZON_DISCLOSURE}</div>
   </div>
 </footer>`;
 
@@ -2826,7 +2893,9 @@ ${renderLines(c.lines)}
           </div>
         </div>
 
-        <a class="buy" href="${shopUrl(c)}" target="_blank" rel="sponsored nofollow noopener">${c.buy}</a>
+        <div class="buy-tip"><strong>Before you buy</strong> ${escapeHtml(c.buyingTip)}</div>
+        <p class="buy-disclosure" id="buy-disclosure"><strong>Paid link to Amazon</strong> ${AMAZON_DISCLOSURE}</p>
+        <a class="buy" href="${shopUrl(c)}" target="_blank" rel="sponsored nofollow noopener" aria-describedby="buy-disclosure">Shop ${escapeHtml(c.buy)} on Amazon</a>
       </section>
 
     </div>
@@ -2922,8 +2991,8 @@ ${HEADER}
 <main class="container">
   <section class="hero">
     <div class="eyebrow">Free · Instant · No signup</div>
-    <h1>How much do you need?</h1>
-    <p>Smart calculators for home and building projects. Get the exact amount of material &mdash; and what it&rsquo;ll cost &mdash; in seconds.</p>
+    <h1>Building material calculators</h1>
+    <p>Estimate quantities, waste and costs for ${C.length} home and garden projects. Choose a calculator or search by material.</p>
   </section>
 
   <div class="tools-bar">
@@ -2940,6 +3009,10 @@ ${tiles}
 
 
   <section class="content">
+    <h2>Plan a project across calculators</h2>
+    <p><strong>Tile a floor.</strong> Use the <a href="/tile-calculator">tile calculator</a> to order whole boxes with spares. Use the actual floor area, excluding spare tile, for <a href="/thinset-calculator">thinset</a> and <a href="/grout-calculator">grout</a>.</p>
+    <p><strong>Build a patio.</strong> Start with the <a href="/paver-calculator">paver layout</a>. Measure the base footprint separately if it extends beyond the patio. Estimate <a href="/gravel-calculator">gravel</a> and <a href="/sand-calculator">bedding sand</a> at their individual depths.</p>
+    <p><strong>Finish a wall.</strong> Estimate <a href="/drywall-calculator">drywall sheets</a>, then plan <a href="/joint-compound-calculator">joint compound</a> and <a href="/paint-calculator">paint</a>. Cut waste increases the sheet order without increasing the wall area to paint.</p>
     <h2>Estimate materials the easy way</h2>
     <p>Every Calculapedia tool uses the same simple idea: tell it the size of your project, and it gives you a transparent estimate of how much material to buy. Results are rounded up with a sensible waste allowance, and each page explains the formula and shows a worked example so you can check the result.</p>
     <p>Use the <a href="/methodology">methodology guide</a> to learn how area, volume, coverage, package sizes, waste, and user-entered prices are handled. These are planning estimates, so confirm the final quantity with the product label or supplier.</p>

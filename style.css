@@ -143,6 +143,14 @@ input[type="number"]:focus, select:focus {
 .result .lines span:last-child { font-weight: 700; color: #fff; font-variant-numeric: tabular-nums; }
 
 /* Buy / affiliate CTA */
+.buy-tip { margin-top: 1rem; line-height: 1.5; color: var(--ink-soft); }
+.buy-tip strong { display: block; }
+.buy-disclosure, footer.site .associate-statement {
+  color: var(--ink-soft); font-size: 0.9375rem; line-height: 1.5; margin: 1rem 0 0;
+}
+.buy-disclosure { background: var(--brand-tint); border-radius: var(--radius-sm); padding: 12px 14px; }
+.buy-disclosure strong { display: block; color: var(--ink); }
+.buy-disclosure + .buy { margin-top: 8px; text-align: center; color: var(--ink); overflow-wrap: anywhere; }
 .buy {
   display: flex; align-items: center; justify-content: center; gap: 8px;
   margin-top: 16px; background: var(--brand); color: #fff; font-weight: 700;
