@@ -256,6 +256,29 @@ body.embed .inputrow .field { min-width: 0; }
 
 /* Static content pages (about, privacy, contact) */
 .prose { max-width: 720px; margin: 26px auto; }
+.compare-link, .compare-home a, .embed-box p a, .biz-block a { font-weight: 700; }
+.compare-link, .compare-home a, .embed-box p a, .prose a:not(.biz-link) {
+  color: #98330e; text-decoration: underline; text-underline-offset: 3px;
+}
+.compare-link { display: block; margin: 16px 0; font-size: 0.94rem; }
+.compare-home { text-align: center; font-size: 0.95rem; }
+.biz-block { border-top: 1px solid var(--line); margin: 24px 0; }
+.biz-link {
+  display: inline-block; background: var(--ink); color: white; padding: 12px 18px;
+  font: inherit; font-weight: 700; border: 0; border-radius: var(--radius-sm); cursor: pointer;
+}
+.biz-link:hover { background: #843212; text-decoration: underline; }
+.quote-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,240px),1fr)); gap: 14px; }
+.quote-grid fieldset { min-width: 0; margin: 0; padding: 16px; border: 1px solid #c2c7ce; border-radius: 12px; }
+.quote-grid legend, .quote-grid output { font-weight: 750; }
+.quote-grid output, .quote-result { overflow-wrap: anywhere; }
+.quote-result { background: var(--brand-tint); padding: 18px; font-weight: 750; border-radius: 12px; margin: 18px 0; }
+@media print {
+  body:has(#quotes) :is(header, footer, .quote-notes, #print-quote) { display: none; }
+  body:has(#quotes) .prose { margin: 0; padding: 0; border: none; box-shadow: none; }
+  .quote-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  #quotes input { padding: 4px; border: 1px solid #888; }
+}
 .overage-guide { width:100%; border-collapse:collapse; margin:18px 0; font-size:15px; }
 .overage-guide th, .overage-guide td { border:1px solid var(--line); padding:10px; text-align:left; vertical-align:top; }
 .overage-guide th { background:#f8fafc; }

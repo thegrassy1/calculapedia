@@ -2450,9 +2450,75 @@ set('cost',P>0?money(ol*ow*P):'—');`,
   }
 });
 
+// Use installed dimensions and supplier yields. Do not infer bag yield from weight.
+const fields = rows => rows.map(([id,label,hint,value])=>({id,label,hint,value,step:'any'}));
+const breakdown = rows => rows.map(([id,label])=>({id,label}));
+const bagLines = breakdown([['netVolume','Joint or bed volume'],['grossVolume','Including allowance'],['orderCost','Whole bag cost']]);
+const orderBags = `
+var yieldFt=num('yieldFt'), allowance=num('allowance'), price=num('price');
+var gross=volume*(1+allowance/100), count=Math.ceil(gross/yieldFt-1e-10);
+var valid=volume>0 && yieldFt>0 && Number.isSafeInteger(count) && count>0;
+set('main',valid?count+(count===1?' bag':' bags'):'Check dimensions and yield');
+set('netVolume',volume>0?Number(volume.toPrecision(5))+' cu ft':'—');
+set('grossVolume',volume>0?Number(gross.toPrecision(5))+' cu ft':'—');
+set('orderCost',valid && price>0?'$'+(price*count).toFixed(2):'—');`;
+
+C.push({
+  slug:'deck-mud-calculator', emoji:'📐', name:'Deck Mud Calculator',
+  tile:'Floor mud bags by square feet and bed thickness',
+  title:'Deck Mud Calculator for Floor Area, Thickness and Bag Yield',
+  desc:'Estimate floor mud volume and whole bags from square feet, average depth in inches and your product yield. Compare a level bed with a tapered bed.',
+  h1:'Deck Mud Calculator', sub:'Enter the floor area and average mortar bed thickness. Replace the example yield with the figure on your bag.',
+  buy:'mortar screed tools',
+  buyingTip:'Check the finished volume per bag, then compare total bag costs. Confirm screed length against your work area.',
+  inputs:fields([['area','Floor area','(sq ft)',60],['depth','Average thickness','(in)',1.25],['yieldFt','Yield per bag','(cu ft)',0.66],['allowance','Extra material','(%)',10],['price','Bag price','(optional, $)',0]]),
+  lines:bagLines,
+  body:"var volume=num('area')*num('depth')/12;"+orderBags,
+  content:{
+    intro:'Divide thickness in inches by 12 to get feet. Multiply by the actual floor area, add your allowance, then divide by finished yield. Round up once at the end.',
+    example:'<strong>60 square feet at 1¼ inches</strong><br>60 × 1.25 ÷ 12 = 6.25 cubic feet. With 10% extra, 6.875 ÷ 0.66 means 11 bags. At 0.50 cubic feet per bag the same bed takes 14 bags.',
+    h3:'When is the midpoint depth accurate?',
+    p:'For a rectangular strip tapering evenly from 1 inch to 1½ inches in one direction, use 1¼ inches. For several planes or an offset drain, calculate each section separately. Add the unrounded volumes before applying waste and rounding to bags.',
+    extra:'<h3>Where the example yields come from</h3><p>The <a href="https://www.quikrete.com/construction-products-guide/-/assets/files/data%20sheet%20-%20floor%20mud%201548-81.pdf">QUIKRETE Floor Mud data sheet</a> lists approximate yields of 0.66 cubic feet for 80 lb and 0.50 for 60 lb. Use your own product instructions for allowable thickness and installation.</p>',
+    faqs:[
+      {q:'Should I use the tile order area?',a:'Use the installed footprint. Spare tiles and cuts increase the order without increasing the mortar bed.'},
+      {q:'Is bonding mortar included?',a:'No. Estimate the separate bonding layer with the <a href="/thinset-calculator">thinset calculator</a> using the specified trowel coverage.'},
+      {q:'What if the bag lists coverage in square feet?',a:'Multiply the stated coverage by its reference thickness in inches and divide by 12. For example, 6 square feet at 1 inch is 0.5 cubic feet.'}
+    ]
+  }
+});
+
+C.push({
+  slug:'pointing-calculator', emoji:'🧱', name:'Pointing Calculator',
+  tile:'Repointing mortar by joint length, width and depth',
+  title:'Pointing Calculator for Mortar Joints and Repointing Bags',
+  desc:'Estimate mortar volume for repointing brick or stone using measured joint length, average width, repair depth and bag yield.',
+  h1:'Pointing Calculator', sub:'Measure the joints you plan to refill. Enter total linear feet rather than the square footage of the wall.',
+  buy:'masonry pointing trowels',
+  buyingTip:'Compare the blade width with your narrowest joint. Have the mortar specification checked for compatibility with the existing masonry.',
+  inputs:fields([['run','Total joint length','(ft)',200],['width','Joint width','(in)',0.375],['depth','Repair depth','(in)',0.75],['yieldFt','Yield per bag','(cu ft)',0.5],['allowance','Extra material','(%)',10],['price','Bag price','(optional, $)',0]]),
+  lines:bagLines,
+  body:"var volume=num('run')*num('width')*num('depth')/144;"+orderBags,
+  content:{
+    intro:'The estimate treats each cleaned joint as a rectangular channel. Multiply length in feet by width and depth in inches, then divide by 144 to convert the cross section to square feet.',
+    example:'<strong>200 feet of joints, ⅜ inch wide and ¾ inch deep</strong><br>200 × 0.375 × 0.75 ÷ 144 = 0.390625 cubic feet. Adding 10% gives about 0.43 cubic feet, within one example half-cubic-foot bag.',
+    h3:'How to measure a patch without counting intersections twice',
+    p:'Measure the continuous horizontal runs first. Add the short vertical gaps between those runs, stopping at the edges of the horizontal joints. Leave sound areas out of the total. For uneven joints, group similar widths and add their volumes before ordering.',
+    extra:'<h3>Scaling from a sample</h3><p>If a representative 10 square foot patch contains 36 linear feet of joints, a similar 50 square foot patch contains about 180 feet. If only a third needs repair, start with 60 feet. Check another patch before using that ratio for the entire wall.</p>',
+    faqs:[
+      {q:'Can I use this for new brickwork?',a:'For full-depth bedding, use the <a href="/mortar-calculator">mortar calculator</a>. This tool covers the measured face repair only.'},
+      {q:'Do the example dimensions specify how far to rake out a joint?',a:'No. They illustrate volume only. Use the actual repair specification, especially on historic masonry.'},
+      {q:'What if the repair depth doubles?',a:'For the same width and run, doubling depth doubles the volume. In the example, that changes the order to two half-cubic-foot bags.'}
+    ]
+  }
+});
+
+
 /* ---------- categories ---------- */
 const CATEGORIES = ['Concrete & Masonry','Landscaping','Flooring & Tile','Walls & Paint','Decking','Roofing','Outdoor'];
 const CAT = {
+  'pointing-calculator':'Concrete & Masonry',
+  'deck-mud-calculator':'Flooring & Tile',
   'concrete-calculator':'Concrete & Masonry',
   'paver-calculator':'Concrete & Masonry',
   'brick-calculator':'Concrete & Masonry',
@@ -2608,7 +2674,13 @@ function shopUrl(c){
 function relatedCalculators(c){
   const group = C.filter(x=>catOf(x.slug)===catOf(c.slug));
   const pos = group.indexOf(c);
-  const related = group.slice(pos+1).concat(group.slice(0,pos)).slice(0,4);
+  const pairs = {
+    'tile':['deck-mud','thinset','grout'], 'thinset':['deck-mud','tile','grout'],
+    'deck-mud':['tile','thinset','grout'], 'brick':['pointing','mortar'],
+    'mortar':['pointing','brick'], 'pointing':['mortar','brick']
+  };
+  const first = (pairs[c.slug.replace(/-calculator$/,'')] || []).map(key=>C.find(x=>x.slug===key+'-calculator'));
+  const related = [...new Set([...first, ...group.slice(pos+1), ...group.slice(0,pos)])].slice(0,4);
   if (!related.length) return '';
   return `<section class="content related">
     <h2>Related ${catOf(c.slug)} Calculators</h2>
@@ -2669,7 +2741,7 @@ function qualityGuidance(c){
 // Fixed iframe height per calculator (inputs render 2-up inside the embed).
 function embedHeight(c){ return 70 + Math.ceil(c.inputs.length/2)*90 + 70 + c.lines.length*34 + 60; }
 function embedSnippet(c){
-  return '<iframe src="'+SITE+'/embed/'+c.slug+'.html" width="100%" height="'+embedHeight(c)+'" '
+  return '<iframe src="'+SITE+'/embed/'+c.slug+'" width="100%" height="'+embedHeight(c)+'" '
     + 'style="border:1px solid #e5e7eb;border-radius:14px;max-width:480px" '
     + 'title="'+stripTags(c.h1)+' — Calculapedia" loading="lazy"></iframe>';
 }
@@ -2735,14 +2807,88 @@ const HEADER = `<header class="site">
 
 const FOOTER = `<footer class="site">
   <div class="container">
-    <nav class="foot-nav"><a href="/">Calculators</a> · <a href="/methodology">Methodology</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a></nav>
+    <nav class="foot-nav"><a href="/">Calculators</a> · <a href="/methodology">Methodology</a> · <a href="/editorial-policy">Editorial policy</a> · <a href="/about">About</a> · <a href="/privacy">Privacy</a> · <a href="/business">For businesses</a> · <a href="/contact">Contact</a></nav>
     <div>© <span id="yr"></span> Calculapedia — free project calculators.</div>
     <div class="disclaimer">Estimates are for planning only. Always confirm quantities with your supplier or contractor before purchasing.</div>
     <div class="associate-statement">${AMAZON_DISCLOSURE}</div>
   </div>
 </footer>`;
 
+const commercialPages = [
+  {
+    slug:'business', title:'Custom Calculators and Sponsorship Inquiries | Calculapedia',
+    desc:'Explore custom estimating tools for material suppliers, branded worksheets and clearly labeled sponsorship inquiries.',
+    h1:'Calculapedia for businesses',
+    body:`<p>Help customers turn a project measurement into an order they can check. Try the <a href="/supplier-comparison">printable supplier comparison</a> or explore the options below.</p>
+    <section class="biz-block" id="custom">
+      <h2>Custom calculators and licensing</h2>
+      <p>A tile distributor might want to quote full cartons and pallets from a project area. A landscape yard might need to apply a delivery minimum and round mulch orders to half yards.</p>
+      <p>For a custom project inquiry, include your website, product type, order increments and a public product sheet. Describe where the calculator would run and which results your customers need.</p>
+      <a class="biz-link" href="mailto:hello@calculapedia.com?subject=Calculapedia%20%7C%20Custom%20calculator">Discuss a custom calculator</a>
+    </section>
+    <section class="biz-block" id="sponsor">
+      <h2>Project sponsorships</h2>
+      <p>Material suppliers and tool makers can propose a sponsorship for a relevant project guide. Include the category, target region, proposed dates and product information.</p>
+      <p>Any paid placement must be labeled and separate from the estimate. Sponsors cannot change formulas, quantities or editorial conclusions. We do not promise traffic or sales.</p>
+      <a class="biz-link" href="mailto:hello@calculapedia.com?subject=Calculapedia%20%7C%20Sponsorship">Propose a sponsorship</a>
+    </section>
+    <h2>Need the standard calculator?</h2>
+    <p>The standard embed remains free. Choose a <a href="/">calculator</a> and copy the code below its guide. For a custom version, scope, pricing and usage rights require a separate agreement.</p>
+    <p>These links open your email app. You decide what to send. You can also email hello@calculapedia.com directly. Please leave out customer records, credentials and private project details.</p>`
+  },
+  {
+    slug:'supplier-comparison', title:'Material Quote Comparison | Pack Sizes and Delivery Costs',
+    desc:'Compare two material quotes with different package sizes, minimum orders and delivery charges. Print a project purchasing worksheet without signing up.',
+    h1:'Compare supplier quotes',
+    body:`<p>Use the same unit for the quantity and both pack sizes, such as square feet of tile or cubic yards of mulch. Include any waste allowance once in the quantity.</p>
+    <div id="quotes">
+      <div class="field"><label for="need">Quantity needed, including waste</label><input id="need" type="number" min="0" step="any" value="110"></div>
+      <div class="quote-grid">
+      ${['A','B'].map((id,i)=>`<fieldset><legend>Supplier ${id}</legend>
+        ${[['size','Units per pack',i?12:10],['price','Price per pack ($)',i?32:28],['minimum','Minimum packs',1],['fees','Total extra fees ($)',i?0:25]].map(([key,label,value])=>`<div class="field"><label for="${key+id}">${label}</label><input id="${key+id}" type="number" min="0" step="${key==='minimum'?1:'any'}" value="${value}"></div>`).join('')}
+        <output id="total${id}"></output></fieldset>`).join('')}
+      </div>
+      <div class="quote-result" id="difference" role="status"></div>
+      <button type="button" class="biz-link" id="print-quote">Print or save as PDF</button>
+    </div>
+    <noscript>Enable JavaScript for live totals. You can also use the example below to compare quotes by hand.</noscript>
+    <script>
+    (function(){
+      const field = id => document.getElementById(id);
+      const usd = cents => '$'+(cents/100).toFixed(2);
+      function total(id){
+        const [need,size,price,min,fees] = ['need','size'+id,'price'+id,'minimum'+id,'fees'+id].map(k=>field(k).valueAsNumber);
+        const packs=Math.max(min,Math.ceil(need/size-1e-10));
+        const cents=packs*Math.round(price*100)+Math.round(fees*100);
+        if(!(need>0 && size>0 && price>=0 && fees>=0 && min>=0 && Number.isSafeInteger(min) && Number.isSafeInteger(packs) && packs>0 && Number.isSafeInteger(cents))){
+          field('total'+id).textContent='Check quantities, whole pack minimum and costs.';
+          return null;
+        }
+        field('total'+id).textContent=packs+(packs===1?' pack':' packs')+' · '+Number((packs*size).toFixed(4))+' units · '+usd(cents);
+        return cents;
+      }
+      function update(){
+        const a=total('A'), b=total('B');
+        field('difference').textContent=a===null || b===null?'Complete both quotes to compare.':a===b?'The two totals are equal.':'Supplier '+(a<b?'A':'B')+' costs '+usd(Math.abs(a-b))+' less.';
+      }
+      field('quotes').addEventListener('input',update);
+      field('print-quote').addEventListener('click',()=>window.print());
+      update();
+    })();
+    </script>
+    <section class="quote-notes">
+      <h2>How a lower pack price can cost more</h2>
+      <p>For 110 square feet, supplier A sells 10-square-foot cartons at $28. Eleven cartons cost $308, plus $25 delivery, for $333. Supplier B sells 12-square-foot cartons at $32. Ten cartons cover 120 square feet for $320 delivered. B saves $13 and leaves 10 square feet extra.</p>
+      <p>These are example quotes. Replace all values with comparable products. Each quote rounds the required pack count up, applies the minimum pack count and adds fees once. Enter tax and delivery in extra fees if they are missing from the pack price. Prices round to cents.</p>
+      <p>The comparison runs in your browser. It does not submit a quote or contact suppliers. Use the print button to keep a copy before closing the page.</p>
+      <p>Estimate quantities for <a href="/tile-calculator">tile</a>, <a href="/mulch-calculator">mulch</a> or <a href="/deck-mud-calculator">floor mud</a>. Suppliers can <a href="/business#custom">ask about a branded version</a>.</p>
+    </section>`
+  }
+];
+
+
 const STATIC = [
+  ...commercialPages,
   {
     slug:'about',
     title:'About Calculapedia — Free Material &amp; Cost Calculators',
@@ -2762,7 +2908,7 @@ const STATIC = [
     title:'Privacy Policy — Calculapedia',
     desc:'How Calculapedia handles information, cookies, advertising, and affiliate links.',
     h1:'Privacy Policy',
-    body:`    <p class="muted-date">Last updated: June 3, 2026</p>
+    body:`    <p class="muted-date">Last updated December 30, 2026</p>
     <p>Calculapedia (&ldquo;we&rdquo;, &ldquo;us&rdquo;) operates calculapedia.com. This page explains what information is involved when you use our calculators and how it is handled.</p>
     <h2>Information we collect</h2>
     <p>Our calculators run entirely in your browser. We do not ask you to create an account, and the numbers you type into a calculator are not sent to us or stored on our servers.</p>
@@ -2775,6 +2921,8 @@ const STATIC = [
     </ul>
     <h2>Analytics</h2>
     <p>We may use privacy-respecting analytics to understand which calculators are popular and how the site performs. Any such data is aggregated and does not identify you personally.</p>
+    <h2>Business inquiries and quote comparisons</h2>
+    <p>Quote comparisons stay in the browser. An inquiry link opens a draft in your mail app with a topic in the subject. Calculapedia receives only the email you choose to send, including your reply address. We use it to handle your inquiry.</p>
     <h2>Affiliate links</h2>
     <p>Some &ldquo;Shop&rdquo; links on our calculators are affiliate links. If you buy through them, we may earn a small commission at no extra cost to you. This helps keep the calculators free.</p>
     <h2>Children&rsquo;s privacy</h2>
@@ -2792,6 +2940,8 @@ const STATIC = [
     body:`    <p>We&rsquo;d love to hear from you &mdash; whether you&rsquo;ve spotted an error in a calculation, want a new calculator added, or have a partnership question.</p>
     <h2>Email</h2>
     <p>Reach us at <a href="mailto:hello@calculapedia.com">hello@calculapedia.com</a> and we&rsquo;ll get back to you as soon as we can.</p>
+    <h2>Commercial inquiries</h2>
+    <p>Explore <a href="/business">custom estimating tools and project sponsorships</a>.</p>
     <h2>Suggest a calculator</h2>
     <p>Is there a material or project calculator you wish existed? Tell us what you&rsquo;d find useful and we&rsquo;ll consider adding it to the site.</p>`
   },
@@ -2893,6 +3043,7 @@ ${renderLines(c.lines)}
           </div>
         </div>
 
+        <a class="compare-link" href="/supplier-comparison">Compare pack prices and delivery costs</a>
         <div class="buy-tip"><strong>Before you buy</strong> ${escapeHtml(c.buyingTip)}</div>
         <p class="buy-disclosure" id="buy-disclosure"><strong>Paid link to Amazon</strong> ${AMAZON_DISCLOSURE}</p>
         <a class="buy" href="${shopUrl(c)}" target="_blank" rel="sponsored nofollow noopener" aria-describedby="buy-disclosure">Shop ${escapeHtml(c.buy)} on Amazon</a>
@@ -2907,6 +3058,7 @@ ${renderLines(c.lines)}
       <h3>${c.content.h3}</h3>
       <p>${c.content.p}</p>
       ${c.content.extra||''}
+      ${c.slug==='tile-calculator' ? '<h3>Estimating marble tile by box</h3><p>For a 90 square foot room with 15% extra for cuts and matching, plan for 103.5 square feet. At 8 square feet per carton, order 13 cartons covering 104 square feet. Sort by color and veining before cutting. For a mirrored vein pattern, map left and right pieces separately. A percentage alone cannot guarantee matched pairs. This calculation covers modular tiles, not a slab cutting plan.</p>' : ''}
 
       <h2>Frequently asked questions</h2>
 ${renderFaqs(c.content.faqs)}
@@ -2918,6 +3070,7 @@ ${relatedCalculators(c)}
   <section class="embed-box">
     <h2>Add this calculator to your site &mdash; free</h2>
     <p>Paste this code onto any web page (blog, forum, business site). It always shows the latest version and links back here.</p>
+    <p>Need your own pack sizes or branding? <a href="/business#custom">Explore custom calculators</a>.</p>
     <textarea class="embed-code" readonly rows="3" onclick="this.select()">${escapeHtml(embedSnippet(c))}</textarea>
     <div class="embed-actions"><button class="embed-copy" type="button">Copy code</button> <span class="embed-copied" hidden>Copied!</span></div>
   </section>
@@ -2957,7 +3110,8 @@ cp.addEventListener('click',function(){
 function homepage(){
   const tiles = C.map(c=>{
     const cat = catOf(c.slug);
-    const search = (c.name+' '+c.tile+' '+cat).toLowerCase().replace(/"/g,'');
+    const aliases = {'tile-calculator':'marble tiles quantity natural stone', 'pointing-calculator':'repointing tuckpointing', 'deck-mud-calculator':'dry pack mortar bed square feet'};
+    const search = (c.name+' '+c.tile+' '+cat+' '+(aliases[c.slug]||'')).toLowerCase().replace(/"/g,'');
     return `    <a class="tile" href="/${c.slug}" data-cat="${cat}" data-search="${search}">
       <div class="emoji">${c.emoji}</div>
       <div class="name">${c.name}</div>
@@ -3002,6 +3156,7 @@ ${chips}
     </div>
   </div>
 
+  <p class="compare-home"><a href="/supplier-comparison">Compare supplier quotes</a> · <a href="/business">Custom tools and sponsorships</a></p>
   <div class="grid" id="grid">
 ${tiles}
   </div>
@@ -3010,7 +3165,9 @@ ${tiles}
 
   <section class="content">
     <h2>Plan a project across calculators</h2>
-    <p><strong>Tile a floor.</strong> Use the <a href="/tile-calculator">tile calculator</a> to order whole boxes with spares. Use the actual floor area, excluding spare tile, for <a href="/thinset-calculator">thinset</a> and <a href="/grout-calculator">grout</a>.</p>
+    <p><strong>Compare material quotes.</strong> Enter pack sizes, minimums and delivery fees in the <a href="/supplier-comparison">printable supplier comparison</a> before choosing a supplier.</p>
+    <p><strong>Repair existing masonry.</strong> Measure only the damaged joints for the <a href="/pointing-calculator">pointing calculator</a>. Use the <a href="/mortar-calculator">mortar calculator</a> for new construction.</p>
+    <p><strong>Tile a floor.</strong> Use the <a href="/tile-calculator">tile calculator</a> to order whole boxes with spares. Use the actual floor area, excluding spare tile, for the <a href="/deck-mud-calculator">floor mud bed</a>, <a href="/thinset-calculator">thinset</a> and <a href="/grout-calculator">grout</a>.</p>
     <p><strong>Build a patio.</strong> Start with the <a href="/paver-calculator">paver layout</a>. Measure the base footprint separately if it extends beyond the patio. Estimate <a href="/gravel-calculator">gravel</a> and <a href="/sand-calculator">bedding sand</a> at their individual depths.</p>
     <p><strong>Finish a wall.</strong> Estimate <a href="/drywall-calculator">drywall sheets</a>, then plan <a href="/joint-compound-calculator">joint compound</a> and <a href="/paint-calculator">paint</a>. Cut waste increases the sheet order without increasing the wall area to paint.</p>
     <h2>Estimate materials the easy way</h2>
@@ -3033,7 +3190,8 @@ document.getElementById('yr').textContent=new Date().getFullYear();
     var q=search.value.trim().toLowerCase(),shown=0;
     tiles.forEach(function(t){
       var okCat=activeCat==='All'||t.getAttribute('data-cat')===activeCat;
-      var okText=!q||t.getAttribute('data-search').indexOf(q)>-1;
+      var terms=t.getAttribute('data-search');
+      var okText=q.split(/\\s+/).every(function(word){return terms.indexOf(word)>-1;});
       var show=okCat&&okText;
       t.classList.toggle('hide',!show);
       if(show)shown++;
