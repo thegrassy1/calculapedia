@@ -277,7 +277,9 @@ footer.site a { color: var(--muted); }
 
 /* Stack the calculator + explainer once the screen gets narrow */
 @media (max-width: 860px) {
-  .layout { grid-template-columns: 1fr; gap: 0; }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .layout > .content, .col-stack { min-width: 0; overflow-wrap: anywhere; }
+  .content table { width: 100%; max-width: 100%; }
   .layout > .calc { margin-bottom: 22px; }
 }
 
@@ -288,4 +290,5 @@ footer.site a { color: var(--muted); }
   .grid { grid-template-columns: 1fr; }
   .inputrow { flex-direction: column; gap: 0; }
   .calc, .content { padding: 20px; }
+  .content .overage-guide :is(th, td) { padding: 6px 4px; }
 }
